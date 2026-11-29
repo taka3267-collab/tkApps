@@ -67,6 +67,9 @@ https://taka3267-collab.github.io/tkApps/admin/recommended-apps.html
 内蔵の既定値は せいくらべ / えほんログ / おでかけ日記 の3件。
 内蔵の既定値は アニメデッキ / コミックデッキ / ブックデッキ の3件。
 
+**アニメデッキ（com.taka.AnimeDeck）も実装済みで、1.0.1 の次のバージョンの公開から反映されます。**
+内蔵の既定値は ブックデッキ / ゲームデッキ の2件。
+
 **友達トーク（com.tkapps.friendTalk）は 1.2.4（2026-11-17 公開）から反映されています。**
 Flutter 製なのでクライアントは
 `friend-talk-ios/lib/services/recommended_apps_service.dart` に Dart 移植してあります。
