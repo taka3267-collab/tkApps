@@ -74,6 +74,10 @@ https://taka3267-collab.github.io/tkApps/admin/recommended-apps.html
 Flutter 製なのでクライアントは
 `friend-talk-ios/lib/services/recommended_apps_service.dart` に Dart 移植してあります。
 
+**すくすく積立（com.taka.Sukusuku）も実装済みで、1.0.0 の公開から反映されます。**
+まだ App Store ID が無いので catalog には未登録（公開後に「アプリ情報」タブで追加する）。
+内蔵の既定値は 投資比較 / せいくらべ / えほんログ の3件。
+
 **投資比較（com.tkapps.tsumitatehikaku）も実装済みで、1.4.1 の公開から反映されます。**
 iOS 16 対応のため、クライアントは `@Observable` ではなく `ObservableObject` に書き換えてある。
 内蔵の既定値は 電卓 / 燃費記録 / クイックノート の3件。

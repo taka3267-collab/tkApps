@@ -953,6 +953,28 @@
       "dog_atlas",
       "dotluma",
       "friendtalk"
+    ],
+    "com.taka.Sukusuku": [
+      "compound_graph",
+      "seikurabe",
+      "ehonlog",
+      "--more--",
+      "babymap",
+      "diary",
+      "quicknote",
+      "bookdeck",
+      "calculator",
+      "fuellog",
+      "trippacy",
+      "focuscamera",
+      "gamedeck",
+      "animedeck",
+      "comicdeck",
+      "geophoto",
+      "train",
+      "dog_atlas",
+      "dotluma",
+      "friendtalk"
     ]
   },
   "bundleToApp": {
