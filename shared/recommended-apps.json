@@ -636,9 +636,9 @@
       "friendtalk"
     ],
     "com.taka.EhonLog": [
+      "bookdeck",
       "seikurabe",
       "babymap",
-      "bookdeck",
       "--more--",
       "train",
       "diary",
@@ -653,8 +653,7 @@
       "fuellog",
       "compound_graph",
       "dog_atlas",
-      "dotluma",
-      "friendtalk"
+      "dotluma"
     ],
     "com.tkapps.tsumitatehikaku": [
       "calculator",
@@ -716,8 +715,7 @@
       "fuellog",
       "compound_graph",
       "dog_atlas",
-      "dotluma",
-      "friendtalk"
+      "dotluma"
     ],
     "com.taka.denshaAsobi": [
       "ehonlog",
@@ -737,8 +735,7 @@
       "geophoto",
       "focuscamera",
       "fuellog",
-      "compound_graph",
-      "friendtalk"
+      "compound_graph"
     ],
     "com.taka.AnimeDeck": [
       "comicdeck",
@@ -951,8 +948,7 @@
       "fuellog",
       "compound_graph",
       "dog_atlas",
-      "dotluma",
-      "friendtalk"
+      "dotluma"
     ],
     "com.taka.Sukusuku": [
       "compound_graph",
@@ -973,8 +969,7 @@
       "geophoto",
       "train",
       "dog_atlas",
-      "dotluma",
-      "friendtalk"
+      "dotluma"
     ]
   },
   "bundleToApp": {

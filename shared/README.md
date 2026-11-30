@@ -70,6 +70,15 @@ https://taka3267-collab.github.io/tkApps/admin/recommended-apps.html
 **アニメデッキ（com.taka.AnimeDeck）も実装済みで、1.0.1 の次のバージョンの公開から反映されます。**
 内蔵の既定値は ブックデッキ / ゲームデッキ の2件。
 
+**えほんログ（com.taka.EhonLog）も実装済みで、1.1.0 の公開から反映されます。**
+内蔵の既定値は ブックデッキ の1件。
+
+### 子供向けのアプリには友達トークを出さない
+
+見知らぬ人との雑談チャットなので、子供自身が触る・子育て中に使うアプリの placements からは外してある。
+対象は **えほんログ / でんしゃあそび / せいくらべ / ベビーマップ / すくすく積立**。
+これらに友達トークを足し直さないこと（管理ページで並べ替えるときも同じ）。
+
 **友達トーク（com.tkapps.friendTalk）は 1.2.4（2026-11-17 公開）から反映されています。**
 Flutter 製なのでクライアントは
 `friend-talk-ios/lib/services/recommended_apps_service.dart` に Dart 移植してあります。
