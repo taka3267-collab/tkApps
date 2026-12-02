@@ -1,208 +1,406 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>えほんログ | T.K Apps</title>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", sans-serif;
-      background: #fdf4e0;
-      color: #4a3f33;
-      line-height: 1.8;
-    }
-    header {
-      background: linear-gradient(135deg, #fdf4e0 0%, #e6f3f8 100%);
-      text-align: center;
-      padding: 56px 20px 48px;
-      border-bottom: 1px solid #ecdfc4;
-    }
-    header .back {
-      display: inline-block;
-      margin-bottom: 18px;
-      color: #8c7d6a;
-      text-decoration: none;
-      font-size: 0.9rem;
-    }
-    .app-mark {
-      width: 86px;
-      height: 86px;
-      margin: 0 auto 18px;
-      border-radius: 24px;
-      background: linear-gradient(135deg, #3ea8ce 0%, #6fb85c 100%);
-      display: grid;
-      place-items: center;
-      color: #fff;
-      font-size: 2.4rem;
-      box-shadow: 0 14px 32px rgba(62, 168, 206, 0.24);
-    }
-    h1 {
-      font-size: 2.45rem;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-    }
-    header p {
-      margin-top: 10px;
-      color: #8c7d6a;
-    }
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 44px 20px 76px;
-    }
-    .hero-copy {
-      background: #fff;
-      border: 1px solid #ecdfc4;
-      border-radius: 18px;
-      padding: 30px;
-      box-shadow: 0 8px 28px rgba(120, 95, 45, 0.10);
-      margin-bottom: 24px;
-    }
-    .hero-copy h2 {
-      color: #2f89aa;
-      font-size: 1.5rem;
-      margin-bottom: 10px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      margin: 24px 0;
-    }
-    .card {
-      background: #fff;
-      border: 1px solid #ecdfc4;
-      border-radius: 16px;
-      padding: 22px;
-      box-shadow: 0 6px 22px rgba(72, 58, 140, 0.07);
-    }
-    .card h3 {
-      color: #2f89aa;
-      font-size: 1.05rem;
-      margin-bottom: 8px;
-    }
-    .badge {
-      display: inline-block;
-      background: #e6f3f8;
-      color: #2f89aa;
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 999px;
-      margin-right: 6px;
-      margin-top: 8px;
-    }
-    .premium {
-      background: linear-gradient(135deg, #fff 0%, #fbfaff 100%);
-      border: 1px solid #ddd6ff;
-      border-radius: 18px;
-      padding: 28px;
-      margin-top: 24px;
-      box-shadow: 0 10px 30px rgba(120, 95, 45, 0.10);
-    }
-    .premium h2 {
-      color: #2f89aa;
-      font-size: 1.25rem;
-      margin-bottom: 12px;
-    }
-    ul { padding-left: 20px; }
-    .links {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      margin-top: 24px;
-    }
-    .link-card {
-      display: block;
-      background: #fff;
-      border: 1px solid #ecdfc4;
-      border-radius: 14px;
-      padding: 18px;
-      color: #4a3f33;
-      text-decoration: none;
-      box-shadow: 0 4px 18px rgba(72, 58, 140, 0.06);
-    }
-    .link-card strong {
-      display: block;
-      color: #2f89aa;
-      margin-bottom: 4px;
-    }
-    footer {
-      text-align: center;
-      padding: 32px 20px;
-      color: #8c7d6a;
-      font-size: 0.85rem;
-    }
-    a { color: #2f89aa; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>えほんログ - 読み聞かせの記録 | 何を読んだかではなく、一緒に何度読んだかを残す</title>
+<meta name="description" content="親子で読んだ絵本を記録するiPhoneアプリ。寝かしつけのあと、表紙を選んで押すだけ。カレンダーには、その日いっしょに読んだ絵本の表紙が並びます。広告なし・アカウント不要・記録は端末とあなたのiCloudだけ。無料。">
+<link rel="canonical" href="https://taka3267-collab.github.io/tkApps/ehonlog/index.html">
+<link rel="icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="えほんログ - 読み聞かせの記録">
+<meta property="og:description" content="何を読んだかではなく、一緒に何度読んだかを残す。親子の読み聞かせを10秒で残せるiPhoneアプリ。">
+<meta property="og:image" content="https://taka3267-collab.github.io/tkApps/ehonlog/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://taka3267-collab.github.io/tkApps/ehonlog/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    /* アプリ本体 (AppTheme.swift) と同じ色を使う。ここがずれるとブランドが割れる */
+    --paper: #fdf4e0;
+    --card: #fffbf2;
+    --ink: #4a3f33;
+    --ink-soft: #8c7d6a;
+    --sky: #3ea8ce;
+    --sky-deep: #2f89aa;
+    --teal: #1e9a97;
+    --line: #ecdfc4;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    /* アプリの見出しと同じ丸ゴシック。無い環境では素直なゴシックに落とす */
+    font-family: "Hiragino Maru Gothic ProN", "ヒラギノ丸ゴ ProN W4", -apple-system,
+                 BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--sky-deep); }
+
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  /* .wrap と同じ要素に付くので、左右 24px を書き戻さないと .wrap の padding が消える */
+  .topbar { display: flex; justify-content: space-between; align-items: center; padding: 18px 24px; font-size: .85rem; }
+  .topbar a { color: var(--ink-soft); text-decoration: none; }
+  .topbar a:hover { color: var(--sky-deep); }
+
+  .hero { padding: 28px 24px 76px; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 40px; align-items: center; }
+  .hero h1 { text-wrap: balance; font-size: clamp(1.5rem, 3.9vw, 2.35rem); line-height: 1.45; font-weight: 800; letter-spacing: .01em; }
+  .hero h1 span { color: var(--sky-deep); }
+  .hero .lead { margin-top: 18px; color: var(--ink-soft); font-size: 1.02rem; }
+  .hero-mark { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+  .hero-mark img { width: 62px; height: 62px; border-radius: 15px; box-shadow: 0 10px 24px rgba(62, 168, 206, .26); }
+  .hero-mark b { font-size: 1rem; font-weight: 700; }
+  .hero-mark small { display: block; color: var(--ink-soft); font-weight: 400; font-size: .84rem; }
+  .hero-shot { justify-self: center; }
+  .hero-shot img { width: 262px; border-radius: 26px; box-shadow: 0 26px 60px rgba(120, 95, 45, .26); }
+
+  /* App Store バッジは Apple の配布物をそのまま使う（色・比率・文字を変えないこと）。
+     https://developer.apple.com/jp/app-store/marketing/guidelines/ */
+  .badge { display: inline-block; margin-top: 26px; line-height: 0; transition: opacity .15s ease; }
+  .badge:hover { opacity: .82; }
+  .badge img { height: 54px; width: auto; }
+
+  .band { padding: 84px 0; }
+  .band + .band { border-top: 1px solid var(--line); }
+  .band.sky { background: var(--sky); color: #fff; border-top: none; }
+  .band.teal { background: var(--teal); color: #fff; border-top: none; }
+  .band.sky .sub, .band.teal .sub,
+  .band.sky .section-lead, .band.teal .section-lead { color: rgba(255,255,255,.88); }
+  .band.sky a, .band.teal a { color: #eaf7fd; }
+
+  .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+  .split.reverse .shot { order: 2; }
+  .split h2 { text-wrap: balance; font-size: clamp(1.45rem, 3.4vw, 2.05rem); line-height: 1.55; font-weight: 800; margin-bottom: 14px; }
+  .split .sub { color: var(--ink-soft); }
+  .split .sub + .sub { margin-top: 14px; }
+  .shot img { width: 100%; max-width: 300px; margin: 0 auto; border-radius: 24px; box-shadow: 0 20px 48px rgba(120, 95, 45, .22); }
+
+  .concept { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 52px; align-items: center; }
+  .concept .eyebrow { font-size: .78rem; letter-spacing: .22em; font-weight: 700; color: rgba(255,255,255,.78); }
+  .concept h2 { text-wrap: balance; font-size: clamp(1.55rem, 4vw, 2.2rem); line-height: 1.6; font-weight: 800; margin: 14px 0 22px; }
+  .concept p { color: rgba(255,255,255,.93); }
+  .concept p + p { margin-top: 14px; }
+  .concept .shot img { box-shadow: 0 24px 54px rgba(0, 0, 0, .26); }
+
+  /* 「冊数ではなく回数」をひと目で見せる対比 */
+  .tally { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 30px; }
+  .tally div { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); border-radius: 16px; padding: 18px 20px; }
+  .tally b { display: block; font-size: 1.4rem; font-weight: 800; line-height: 1.5; }
+  .tally small { font-size: .84rem; color: rgba(255,255,255,.85); line-height: 1.7; display: block; }
+  .tally .on { background: #fff; border-color: transparent; color: var(--ink); }
+  .tally .on small { color: var(--ink-soft); }
+
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 36px; }
+  .feature { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .feature h3 { font-size: 1rem; margin-bottom: 6px; }
+  .feature p { font-size: .92rem; color: var(--ink-soft); line-height: 1.8; }
+
+  h2.section-title { text-wrap: balance; font-size: clamp(1.4rem, 3.2vw, 1.95rem); font-weight: 800; margin-bottom: 8px; }
+  .section-lead { color: var(--ink-soft); }
+
+  .promise { list-style: none; padding: 0; margin-top: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .promise li { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); border-radius: 14px; padding: 16px 18px; }
+  .promise b { display: block; font-size: 1rem; }
+  .promise small { font-size: .86rem; color: rgba(255,255,255,.85); line-height: 1.75; display: block; margin-top: 2px; }
+
+  dl { margin-top: 26px; }
+  dt { font-weight: 700; margin-top: 22px; }
+  dd { color: var(--ink-soft); margin-top: 6px; }
+
+  .closing { text-align: center; }
+  .closing img.mark { width: 92px; height: 92px; border-radius: 23px; margin: 0 auto 18px; box-shadow: 0 16px 36px rgba(0,0,0,.22); }
+  .closing h2 { font-size: 1.55rem; margin-bottom: 4px; }
+  .closing p { opacity: .92; }
+
+  footer { padding: 46px 0 40px; text-align: center; color: var(--ink-soft); font-size: .86rem; }
+  footer nav { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px; }
+  footer a { color: var(--ink-soft); }
+
+  /* 下部の固定バー。冒頭の App Store ボタンが見えている間は出さない（JS で切り替える）。 */
+  .sticky { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(253, 244, 224, .94);
+            backdrop-filter: saturate(180%) blur(12px); border-top: 1px solid var(--line); z-index: 20;
+            transform: translateY(100%); opacity: 0; pointer-events: none;
+            transition: transform .25s ease, opacity .25s ease; }
+  .sticky.is-shown { transform: none; opacity: 1; pointer-events: auto; }
+  .sticky .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 10px; padding-bottom: 10px; }
+  .sticky img { width: 44px; height: 44px; border-radius: 11px; }
+  .sticky .who { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .sticky b { font-size: .95rem; }
+  .sticky small { display: block; color: var(--ink-soft); font-size: .78rem; font-weight: 400; }
+  .sticky .badge { margin-top: 0; flex: 0 0 auto; }
+  .sticky .badge img { width: auto; height: 50px; border-radius: 0; }
+  /* バーが出ているあいだだけ、下の文章が隠れないよう逃がす */
+  body.has-sticky { padding-bottom: 76px; }
+  @media (prefers-reduced-motion: reduce) { .sticky { transition: none; } }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: minmax(0, 1fr); gap: 30px; padding: 12px 24px 56px; }
+    .hero-shot img { width: 240px; }
+    .split { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+    .split.reverse .shot { order: 0; }
+    .band { padding: 62px 0; }
+    .concept { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+    .tally { grid-template-columns: minmax(0, 1fr); }
+    .sticky small { display: none; }
+    .sticky .who { flex: 1 1 auto; overflow: hidden; }
+    .sticky b { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  }
+</style>
 </head>
 <body>
-<header>
-  <a class="back" href="../index.html">← T.K Apps トップへ</a>
-  <div class="app-mark" aria-hidden="true">📖</div>
-  <h1>えほんログ</h1>
-  <p>親子で読んだ絵本を、かんたんに残す読み聞かせ記録アプリ</p>
+
+<div class="wrap topbar">
+  <a href="../index.html">← T.K Apps</a>
+</div>
+
+<header class="wrap hero">
+  <div>
+    <div class="hero-mark">
+      <img src="icon.png" alt="えほんログのアイコン" width="62" height="62">
+      <b>えほんログ - 読み聞かせの記録<small>iPhone / iPad ・ 無料</small></b>
+    </div>
+    <h1>何を読んだかではなく、<br><span>一緒に何度読んだかを残す。</span></h1>
+    <p class="lead">寝かしつけのあと、表紙を選んで押すだけ。10秒で、その日いっしょに読んだ絵本が残ります。</p>
+    <a class="badge" id="hero-cta" href="https://apps.apple.com/jp/app/id6814893933">
+      <img src="appstore-badge-ja.svg" alt="App Store からダウンロード" width="147" height="54">
+    </a>
+  </div>
+  <div class="hero-shot">
+    <img src="shot-1.jpg" alt="読んだ絵本の表紙が並ぶ本棚の画面" width="570" height="1240">
+  </div>
 </header>
 
-<main>
-  <section class="hero-copy">
-    <h2>何を読んだかではなく、一緒に何度読んだかを残す。</h2>
-    <p>「えほんログ」は、親子で読んだ絵本を記録するiOSアプリです。寝かしつけのあと、表紙を選んで数タップするだけで、その日に読んだ絵本を残せます。アカウント登録は不要。記録はお使いのiPhoneと、あなた自身のiCloudの中だけに保存されます。</p>
-    <span class="badge">iOS</span>
-    <span class="badge">読み聞かせ</span>
-    <span class="badge">絵本</span>
-    <span class="badge">図書館</span>
-  </section>
+<section class="band sky">
+  <div class="wrap concept">
+    <div>
+      <p class="eyebrow">EHONLOG</p>
+      <h2>10冊持っているより、<br>1冊を10回。</h2>
+      <p>読書の記録は、たいてい「何冊読んだか」を数えます。けれど子どもは、気に入った絵本を何度でも持ってきます。同じ絵本を10回読んだ夜のほうが、10冊を1回ずつ読んだ夜より、ずっと思い出になっているはずです。</p>
+      <p>えほんログが数えるのは、いっしょに読んだ回数です。だから、同じ絵本を何度選んでもかまいません。</p>
+      <div class="tally">
+        <div>
+          <b>52冊</b>
+          <small>よくある読書記録が数える数</small>
+        </div>
+        <div class="on">
+          <b>ぐりとぐら 18回</b>
+          <small>えほんログが数える数</small>
+        </div>
+      </div>
+    </div>
+    <div class="shot">
+      <img src="shot-6.jpg" alt="今月の読み聞かせ回数と、よく読んだ絵本が並ぶきろくの画面" width="570" height="1240" loading="lazy">
+    </div>
+  </div>
+</section>
 
-  <section class="grid">
-    <div class="card">
-      <h3>10秒で残せる記録</h3>
-      <p>本棚から読んだ絵本を選んで、子どもと読んだ人を確認するだけ。子どもの選択は前回のまま、読んだ人もこの端末のいつもの人が最初から選ばれています。絵文字やメモは、つけてもつけなくてもかまいません。</p>
+<section class="band">
+  <div class="wrap split">
+    <div class="shot">
+      <img src="shot-3.jpg" alt="読んだ絵本を表紙から選んでいる画面" width="570" height="1240" loading="lazy">
     </div>
-    <div class="card">
-      <h3>検索・バーコードで登録</h3>
-      <p>タイトルやISBNで検索、または裏表紙のバーコードを読み取って登録。ISBNのない月刊絵本は手で登録できます。複数冊をまとめて登録することもできます。</p>
+    <div>
+      <h2>読んだ絵本を、<br>表紙から選ぶだけ。</h2>
+      <p class="sub">本棚から、その夜に読んだ絵本の表紙をタップします。子どもは前回えらんだ子が、読んだ人はこの端末のいつもの人が、最初から選ばれています。絵文字とメモは、つけてもつけなくてもかまいません。</p>
+      <p class="sub">タイトルを打ち込む必要はありません。眠たい手でも終わります。</p>
     </div>
-    <div class="card">
-      <h3>図書館の返却日を管理</h3>
-      <p>借りた絵本の返却日を冊ごとに管理。3冊だけ返す、1冊だけ延長する、といった使い方にも対応しています。返却日の前日にはお知らせします。</p>
-    </div>
-    <div class="card">
-      <h3>あとから振り返る</h3>
-      <p>今月の読み聞かせ回数、よく読んだ絵本、子どもごとの「◯歳の頃によく読んだ本」を振り返れます。読んだ時の年齢は、誕生年月と記録した日から計算して表示します。</p>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <section class="premium">
-    <h2>子どものことは、外に出しません</h2>
-    <p>広告と分析の仕組みは入れていません。子どものニックネームや誕生年月、読み聞かせの記録が、当方のサーバーに送られることはありません。</p>
-    <ul>
-      <li>アカウント登録なし・SNS機能なし</li>
-      <li>広告なし・第三者の分析SDKなし</li>
-      <li>データは端末と、あなた自身のiCloudの中だけ</li>
-      <li>外部と通信するのは、絵本の検索と表紙画像の取得のときだけ</li>
+<section class="band">
+  <div class="wrap split reverse">
+    <div class="shot">
+      <img src="shot-2.jpg" alt="読んだ日に絵本の表紙が並ぶカレンダー画面" width="570" height="1240" loading="lazy">
+    </div>
+    <div>
+      <h2>読んだ日に、<br>表紙が並ぶ。</h2>
+      <p class="sub">カレンダーのマスに出るのは数字ではなく、その日いっしょに読んだ絵本の表紙です。月をめくっていくと、「この週はずっとこれだったな」が絵のまま見えてきます。</p>
+      <p class="sub">日をタップすると、その夜の記録が開きます。あとから直すこともできます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div class="shot">
+      <img src="shot-4.jpg" alt="図書館から借りた絵本の返却日が並ぶ画面" width="570" height="1240" loading="lazy">
+    </div>
+    <div>
+      <h2>図書館の本も、<br>返す日まで。</h2>
+      <p class="sub">貸出レシートを撮ると、借りた絵本と返却期限がまとめて入ります。読み取りはこのiPhoneの中だけで行われます。</p>
+      <p class="sub">返却は冊ごと。3冊だけ返す、1冊だけ延長する、にも対応しています。返却日の前日にはお知らせします。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split reverse">
+    <div class="shot">
+      <img src="shot-5.jpg" alt="定番や話題の絵本が並ぶさがすの画面" width="570" height="1240" loading="lazy">
+    </div>
+    <div>
+      <h2>つぎの一冊を、<br>さがす。</h2>
+      <p class="sub">検索欄が空のときは、「定番」と「話題」の棚が並びます。なんさい向けかでも探せます。紹介文も読めるので、読んでみたいかどうかをその場で決められます。</p>
+      <p class="sub">裏表紙のバーコードからも登録できます。検索で見つからない絵本は、表紙を撮って登録できます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div class="shot">
+      <img src="shot-7.jpg" alt="読んだ絵本に絵文字とメモをつける記録シート" width="570" height="1240" loading="lazy">
+    </div>
+    <div>
+      <h2>何歳の頃に、<br>何を読んでいたか。</h2>
+      <p class="sub">子どもの誕生年月を入れておくと、「3歳の頃によく読んだ本」があとから出てきます。読んだときの年齢は、記録した日から毎回計算します。</p>
+      <p class="sub">日付がはっきりしない思い出も残せます。「この月ごろ」「◯歳の頃」「おぼえていない」から選べるので、昔のこともさかのぼって書けます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="section-title">そのほかにできること</h2>
+    <p class="section-lead">毎晩つかうのは「読んだ」ボタンだけ。残りは、必要になったときに。</p>
+    <div class="features">
+      <div class="feature">
+        <h3>ホーム画面ウィジェット</h3>
+        <p>今日読んだ冊数と、最近読んだ絵本の表紙が並びます。アプリを開かなくても、今日の一冊を思い出せます。</p>
+      </div>
+      <div class="feature">
+        <h3>タグ</h3>
+        <p>「寝る前」「おでかけ」など、自由なラベルをつけて本棚を絞り込めます。つけなくても困りません。</p>
+      </div>
+      <div class="feature">
+        <h3>持っている / 借りている / ほしい</h3>
+        <p>絵本ごとに分けられます。ほしい本をためておいて、書店や図書館で見返せます。</p>
+      </div>
+      <div class="feature">
+        <h3>まとめて設定</h3>
+        <p>本棚から何冊かまとめて選んで、状態・タグ・貸出を一度に変えられます。</p>
+      </div>
+      <div class="feature">
+        <h3>iCloudで同期</h3>
+        <p>同じApple Accountの iPhone と iPad で、本棚と記録がそろいます。機種変更しても残ります。</p>
+      </div>
+      <div class="feature">
+        <h3>お気に入り</h3>
+        <p>何度も読む絵本に印をつけて、本棚ですぐ出せるようにしておけます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band teal">
+  <div class="wrap">
+    <h2 class="section-title">子どものことは、外に出しません。</h2>
+    <p class="section-lead">このアプリには、広告も分析の仕組みも入れていません。子どもに見せたくないものが出てくる余地を、はじめから作っていません。</p>
+    <ul class="promise">
+      <li>
+        <b>広告なし</b>
+        <small>第三者の広告SDKを使っていません。アプリ内に広告は出ません。</small>
+      </li>
+      <li>
+        <b>アカウント登録なし</b>
+        <small>メールアドレスも、ログインも要りません。入れたその場から使えます。</small>
+      </li>
+      <li>
+        <b>分析・追跡なし</b>
+        <small>第三者の分析SDK・トラッキングSDKを一切使っていません。</small>
+      </li>
+      <li>
+        <b>記録は端末とあなたのiCloudだけ</b>
+        <small>子どものニックネーム・誕生年月・読んだ記録が、当方のサーバーに送られることはありません。</small>
+      </li>
     </ul>
-  </section>
+    <p class="section-lead" style="margin-top: 24px">外部と通信するのは、絵本をさがすときと、表紙の画像を取ってくるときだけです。送るのは検索した言葉かISBNだけで、子どもの情報や読んだ記録は送りません。くわしくは<a href="privacy-policy.html">プライバシーポリシー</a>に書いています。</p>
+  </div>
+</section>
 
-  <section class="links">
-    <a class="link-card" href="privacy-policy.html">
-      <strong>プライバシーポリシー</strong>
-      記録するデータ、保存場所、外部サービスの取り扱いについて
-    </a>
-    <a class="link-card" href="terms.html">
-      <strong>利用規約</strong>
-      アプリの利用条件、バックアップ、通知、免責事項について
-    </a>
-    <a class="link-card" href="mailto:tkapps.support@gmail.com">
-      <strong>お問い合わせ</strong>
-      不具合やご要望はメールでお送りください
-    </a>
-  </section>
-</main>
+<section class="band">
+  <div class="wrap">
+    <h2 class="section-title">よくある質問</h2>
+    <dl>
+      <dt>無料ですか？</dt>
+      <dd>無料です。アプリ内課金もありません。</dd>
 
-<footer>
+      <dt>子どもに使わせるアプリですか？</dt>
+      <dd>いいえ。保護者が記録するためのアプリです。子ども向けカテゴリには申請していません。</dd>
+
+      <dt>ISBNのない絵本は登録できますか？</dt>
+      <dd>できます。月刊絵本などは手で登録できます。表紙を撮って登録することもできます。</dd>
+
+      <dt>機種変更したら記録はどうなりますか？</dt>
+      <dd>同じApple Accountでサインインすれば、iCloud経由でそのまま引き継がれます。</dd>
+
+      <dt>家族の端末で同じ本棚を見られますか？</dt>
+      <dd>いまは、同じApple Accountの端末のあいだで同期します。別のApple Accountどうしでの共有は、これから用意します。</dd>
+
+      <dt>絵本の情報はどこから来ていますか？</dt>
+      <dd>楽天ウェブサービスの書籍検索を使っています。表紙の画像も同じところから取ってきています。</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band sky">
+  <div class="wrap closing">
+    <img class="mark" src="icon.png" alt="" width="92" height="92">
+    <h2>えほんログ - 読み聞かせの記録</h2>
+    <p>何を読んだかではなく、一緒に何度読んだかを残す。</p>
+    <a class="badge" href="https://apps.apple.com/jp/app/id6814893933">
+      <img src="appstore-badge-ja-white.svg" alt="App Store からダウンロード" width="147" height="54">
+    </a>
+  </div>
+</section>
+
+<footer class="wrap">
+  <nav>
+    <a href="privacy-policy.html">プライバシーポリシー</a>
+    <a href="terms.html">利用規約</a>
+    <a href="mailto:tkapps.support@gmail.com">お問い合わせ</a>
+    <a href="../index.html">T.K Apps</a>
+  </nav>
   <p>&copy; 2026 T.K Apps</p>
 </footer>
+
+<div class="sticky">
+  <div class="wrap">
+    <div class="who">
+      <img src="icon.png" alt="" width="44" height="44">
+      <b>えほんログ<small>読み聞かせの記録 ・ 無料</small></b>
+    </div>
+    <a class="badge" href="https://apps.apple.com/jp/app/id6814893933">
+      <img src="appstore-badge-ja.svg" alt="App Store からダウンロード" width="136" height="50">
+    </a>
+  </div>
+</div>
+
+<script>
+  // 冒頭の App Store ボタンが見えているあいだは、下の固定バーを隠しておく。
+  // 上に戻ってボタンが再び見えたら、また隠れる。
+  (function () {
+    var bar = document.querySelector('.sticky');
+    var anchor = document.getElementById('hero-cta');
+    if (!bar || !anchor) return;
+    var shown = null;
+    function update() {
+      var show = anchor.getBoundingClientRect().bottom < 0;
+      if (show === shown) return;
+      shown = show;
+      bar.classList.toggle('is-shown', show);
+      document.body.classList.toggle('has-sticky', show);
+    }
+    addEventListener('scroll', update, { passive: true });
+    addEventListener('resize', update);
+    update();
+  })();
+</script>
+
 </body>
 </html>
