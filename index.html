@@ -51,17 +51,16 @@
       gap: 20px;
       align-items: flex-start;
     }
+    /* App Store で公開しているアイコンをそのまま使う（icons/ に実物を置いてある） */
     .app-icon {
       width: 72px;
       height: 72px;
       border-radius: 16px;
-      background: linear-gradient(135deg, #667eea, #764ba2);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2rem;
+      overflow: hidden;
+      background: #eef0f6;
       flex-shrink: 0;
     }
+    .app-icon img { width: 72px; height: 72px; display: block; }
     .app-info h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 6px; }
     .app-info p  { font-size: 0.95rem; color: #555; margin-bottom: 14px; }
     .badge {
@@ -125,7 +124,7 @@
   <section>
     <h2>Apps</h2>
     <div class="app-card">
-      <div class="app-icon" style="background:linear-gradient(135deg,#f56138,#14a07d);">⛽</div>
+      <div class="app-icon"><img src="icons/fuellog.jpg" alt="" width="72" height="72"></div>
       <div class="app-info">
         <h3>FuelLog</h3>
         <p>給油量・金額・走行距離を記録して、最新の燃費や直近3ヶ月の平均燃費を見やすく確認できるiOSアプリです。</p>
@@ -138,7 +137,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#f05d50,#f4b86a);">🍼</div>
+      <div class="app-icon"><img src="icons/babymap.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>BabyMap</h3>
         <p>授乳室、おむつ交換台、ミルク用のお湯、キッズスペースなど、子連れ外出に役立つ施設を地図や一覧から探せるiOSアプリです。</p>
@@ -151,7 +150,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#6c63ff,#ff8f87);">✎</div>
+      <div class="app-icon"><img src="icons/diary.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>日記</h3>
         <p>毎日の出来事や気持ちを文章・写真・タグで残し、タイムラインやカレンダーで振り返れるiOS日記アプリです。</p>
@@ -164,7 +163,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#3478f6,#8fc1ff);">✐</div>
+      <div class="app-icon"><img src="icons/quicknote.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>メモ - クイックノート</h3>
         <p>起動してすぐ書ける軽快なiOSメモアプリです。箇条書き・チェックリスト、コピー・画像共有、20種類のテーマ、iCloud同期に対応しています。</p>
@@ -177,7 +176,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#f06a54,#f5a07a);">📚</div>
+      <div class="app-icon"><img src="icons/bookdeck.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>ブックデッキ</h3>
         <p>本を検索・バーコードで登録して、表紙が並ぶ自分だけの本棚を育てるiOS読書記録アプリです。ステータス・評価・メモ・タグ・シリーズで整理できます。</p>
@@ -190,7 +189,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#f06a54,#e0a04a);">🎮</div>
+      <div class="app-icon"><img src="icons/gamedeck.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>ゲームデッキ</h3>
         <p>ゲームを検索・バーコードで登録して、パッケージが並ぶ自分だけのゲーム棚を作るiOSゲーム記録アプリです。積みゲー・プレイ中・クリア、プレイ時間、評価・メモ・タグで整理できます。</p>
@@ -203,7 +202,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#f06a54,#e0a04a);">📺</div>
+      <div class="app-icon"><img src="icons/animedeck.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>アニメデッキ</h3>
         <p>アニメを検索して、ポスターが並ぶ自分だけのアニメ棚を作るiOSアニメ記録アプリです。見たい・視聴中・視聴済み、話数ごとの進み具合、評価・感想・タグで整理でき、クールごとのティア表や年間の振り返りも作れます。</p>
@@ -216,7 +215,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#ff3b30,#7a1410);">💡</div>
+      <div class="app-icon"><img src="icons/dotluma.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>DotLuma - LED電光掲示板</h3>
         <p>文字を入れて再生するだけで、iPhone / iPad が光る電光掲示板になるiOSアプリです。ライブの応援、空港のお迎え、お店の案内に使えます。動画・GIFの書き出しにも対応しています。</p>
@@ -229,7 +228,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#e8713f,#f2b25e);">📍</div>
+      <div class="app-icon"><img src="icons/trippacy.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>Trippacy - おでかけと旅の地図日記</h3>
         <p>撮りっぱなしの写真の撮影日時と位置情報から、訪れた場所と移動ルートを自動で地図にまとめるiOSアプリです。カレンダーで振り返れて、記録は端末の中だけに保存されます。</p>
@@ -242,7 +241,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#2bc4a8,#1f6fe5);">🗺️</div>
+      <div class="app-icon"><img src="icons/geophoto.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>位置情報編集・削除 - GeoPhoto</h3>
         <p>位置情報のない写真に、撮影場所をあとからまとめて追加・変更・削除できるiOSアプリです。日付や時間ごとにまとめて選び、施設名の検索や地図で場所を指定できます。写真は端末の中だけで処理されます。</p>
@@ -255,7 +254,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#f06a54,#e0a04a);">📚</div>
+      <div class="app-icon"><img src="icons/comicdeck.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>コミックデッキ</h3>
         <p>マンガを検索・バーコードで登録して、表紙が並ぶ自分だけのマンガ棚を作るiOSマンガ記録アプリです。読みたい・読書中・読了、読んだ巻と持っている巻、評価・感想・タグで整理でき、ティア表や年間の振り返りも作れます。</p>
@@ -268,7 +267,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon">📖</div>
+      <div class="app-icon"><img src="icons/ehonlog.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>えほんログ</h3>
         <p>親子で読んだ絵本を記録するiOSアプリです。表紙を選んで数タップするだけで読み聞かせを記録でき、図書館で借りた絵本の返却日も管理できます。</p>
@@ -281,7 +280,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:none;overflow:hidden;"><img src="sukusuku/icon.png" alt="" width="72" height="72" style="width:72px;height:72px;display:block;"></div>
+      <div class="app-icon"><img src="icons/sukusuku.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>すくすく積立</h3>
         <p>2027年に始まるこどもNISAで、子どもが18歳になったときにいくら準備できるかを試算するiOSアプリです。生年月日と毎月の金額を選ぶだけで、児童手当をそのまま積み立てた場合や大学費用の目安までわかります。</p>
@@ -293,7 +292,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:none;overflow:hidden;"><img src="focus-camera/icon.png" alt="" width="72" height="72" style="width:72px;height:72px;display:block;"></div>
+      <div class="app-icon"><img src="icons/focuscamera.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>集中カメラ</h3>
         <p>自分をインカメラに映して、ひとりの勉強や仕事に集中するiOSアプリです。離席やよそ見が続くとお知らせし、タイマーはダイナミックアイランドに表示。顔の判定は端末内で行い、映像は保存・送信しません。</p>
@@ -306,7 +305,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon">💬</div>
+      <div class="app-icon"><img src="icons/friendtalk.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>友達トーク</h3>
         <p>匿名で友達を探して1対1でトークできるiOSアプリです。プロフィールを設定して、趣味の合う人と気軽にメッセージを交換しましょう。</p>
@@ -318,7 +317,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#9bcfab,#ffd267,#ff9f86);">●</div>
+      <div class="app-icon"><img src="icons/seikurabe.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>せいくらべ</h3>
         <p>子供の身長・体重・写真を記録し、成長の変化を一覧やグラフで振り返るiOSアプリです。</p>
@@ -330,7 +329,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#3a7fd4,#6ec6a0);">📈</div>
+      <div class="app-icon"><img src="icons/tsumitate-hikaku.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>積立比較</h3>
         <p>年利・毎月積立額・運用期間を自由に設定して、複数の積立プランをグラフで比較できる投資シミュレーションiOSアプリです。</p>
@@ -343,7 +342,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#0f8fe8,#ff8b1a);">🚆</div>
+      <div class="app-icon"><img src="icons/train.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>電車あそび</h3>
         <p>電車を走らせたり、れんけつ・きりはなしを楽しめる電車連結シミュレーションゲームです。</p>
@@ -356,7 +355,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#111827,#ff8b1a);">計</div>
+      <div class="app-icon"><img src="icons/calculator.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>電卓 広告なし</h3>
         <p>計算画面に広告を表示しない、シンプルで見やすいiOS電卓アプリです。履歴、メモリー、税込・税抜、割引計算にも対応しています。</p>
@@ -369,7 +368,7 @@
       </div>
     </div>
     <div class="app-card" style="margin-top:20px;">
-      <div class="app-icon" style="background:linear-gradient(135deg,#f2d26b,#c89b6a,#8c6646);">🐾</div>
+      <div class="app-icon"><img src="icons/dog-atlas.jpg" alt="" width="72" height="72" loading="lazy"></div>
       <div class="app-info">
         <h3>みんなの犬図鑑</h3>
         <p>愛犬の写真を投稿して、みんなで犬種図鑑を作っていくiOSアプリです。あなたの愛犬が、図鑑の1ページになります。</p>
