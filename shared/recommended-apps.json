@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T17:43:06Z",
+  "updatedAt": "2026-12-04T07:47:15Z",
   "iconBaseUrl": "https://taka3267-collab.github.io/tkApps/shared/",
   "catalog": {
     "diary": {
@@ -404,20 +404,20 @@
       "icon": "icons/dotluma.png",
       "localizations": {
         "ja": {
-          "title": "LED電光掲示板",
-          "detail": "文字を入れて再生するだけ。画面が光る電光掲示板になる"
+          "title": "LED看板風 メッセージ動画作成ツール",
+          "detail": "文字を入れるだけでGIF・動画に。LINEに貼って送ると喜ばれるかも"
         },
         "en": {
-          "title": "DotLuma",
-          "detail": "Type a message and press play - your screen becomes a glowing LED sign"
+          "title": "LED Sign Message Maker",
+          "detail": "Type a message and save it as a GIF or video - fun to send in any chat"
         },
         "ko": {
-          "title": "LED 전광판",
-          "detail": "글자를 넣고 재생하기만 하면 화면이 빛나는 전광판으로"
+          "title": "LED 간판풍 메시지 영상 만들기",
+          "detail": "글자만 넣으면 GIF·영상으로. 메신저에 붙여 보내면 반응이 좋을지도"
         },
         "zh-Hans": {
-          "title": "LED 显示屏",
-          "detail": "输入文字并播放，屏幕就变成发光的显示屏"
+          "title": "LED 看板风 消息视频制作",
+          "detail": "输入文字即可生成 GIF 或视频，发到聊天里也很合适"
         }
       }
     },
