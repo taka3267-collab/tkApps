@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T07:47:15Z",
+  "updatedAt": "2026-12-05T05:15:50Z",
   "iconBaseUrl": "https://taka3267-collab.github.io/tkApps/shared/",
   "catalog": {
     "diary": {
@@ -176,6 +176,16 @@
         "zh-Hans": {
           "title": "宝宝相册日记",
           "detail": "用照片和一句话，把孩子的每一天留成相册"
+        }
+      }
+    },
+    "sukusuku": {
+      "appStoreId": "6841093681",
+      "icon": "icons/sukusuku.png",
+      "localizations": {
+        "ja": {
+          "title": "すくすく積立 - こどもNISA試算",
+          "detail": "生年月日と毎月の金額だけで、18歳までにいくら貯まるかがわかる"
         }
       }
     },
@@ -450,6 +460,7 @@
       "quicknote",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "calculator",
       "gamedeck",
@@ -473,6 +484,7 @@
       "quicknote",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "geophoto",
       "calculator",
@@ -496,6 +508,7 @@
       "bookdeck",
       "gamedeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "animedeck",
       "comicdeck",
@@ -515,6 +528,7 @@
       "animedeck",
       "gamedeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "diary",
       "quicknote",
@@ -535,6 +549,7 @@
       "calculator",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "trippacy",
       "focuscamera",
@@ -556,6 +571,7 @@
       "diary",
       "calculator",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "bookdeck",
       "gamedeck",
@@ -577,6 +593,7 @@
       "diary",
       "compound_graph",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "fuellog",
       "bookdeck",
@@ -599,6 +616,7 @@
       "comicdeck",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "diary",
       "quicknote",
@@ -619,6 +637,7 @@
       "diary",
       "calculator",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "compound_graph",
       "quicknote",
@@ -639,6 +658,7 @@
       "bookdeck",
       "seikurabe",
       "babymap",
+      "sukusuku",
       "--more--",
       "train",
       "diary",
@@ -656,6 +676,7 @@
       "dotluma"
     ],
     "com.tkapps.tsumitatehikaku": [
+      "sukusuku",
       "calculator",
       "fuellog",
       "quicknote",
@@ -681,6 +702,7 @@
       "trippacy",
       "diary",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "geophoto",
       "quicknote",
@@ -701,6 +723,7 @@
       "seikurabe",
       "ehonlog",
       "trippacy",
+      "sukusuku",
       "--more--",
       "train",
       "diary",
@@ -721,6 +744,7 @@
       "ehonlog",
       "seikurabe",
       "babymap",
+      "sukusuku",
       "--more--",
       "dotluma",
       "diary",
@@ -742,6 +766,7 @@
       "gamedeck",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "friendtalk",
       "diary",
@@ -764,6 +789,7 @@
       "bookdeck",
       "gamedeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "friendtalk",
       "diary",
@@ -784,6 +810,7 @@
       "diary",
       "quicknote",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "calculator",
       "babymap",
@@ -805,6 +832,7 @@
       "diary",
       "quicknote",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "babymap",
       "fuellog",
@@ -826,6 +854,7 @@
       "quicknote",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "calculator",
       "gamedeck",
@@ -848,6 +877,7 @@
       "quicknote",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "calculator",
       "gamedeck",
@@ -871,6 +901,7 @@
       "friendtalk",
       "calculator",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "train",
       "diary",
@@ -891,6 +922,7 @@
       "quicknote",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "calculator",
       "gamedeck",
@@ -913,6 +945,7 @@
       "quicknote",
       "bookdeck",
       "--more--",
+      "sukusuku",
       "seikurabe",
       "calculator",
       "gamedeck",
@@ -934,6 +967,7 @@
       "ehonlog",
       "babymap",
       "train",
+      "sukusuku",
       "--more--",
       "diary",
       "trippacy",
@@ -991,7 +1025,8 @@
     "com.taka.ComicDeck": "comicdeck",
     "com.taka.Trippacy": "trippacy",
     "com.taka.GeoPhoto": "geophoto",
-    "com.taka.DotLuma": "dotluma"
+    "com.taka.DotLuma": "dotluma",
+    "com.taka.SukusukuTsumitate": "sukusuku"
   },
   "targetNames": {
     "com.taka.UchiLog": "UchiLog",

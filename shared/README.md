@@ -83,8 +83,10 @@ https://taka3267-collab.github.io/tkApps/admin/recommended-apps.html
 Flutter 製なのでクライアントは
 `friend-talk-ios/lib/services/recommended_apps_service.dart` に Dart 移植してあります。
 
-**すくすく積立（com.taka.SukusukuTsumitate）も実装済みで、1.0.0 の公開から反映されます。**
-まだ App Store ID が無いので catalog には未登録（公開後に「アプリ情報」タブで追加する）。
+**すくすく積立（com.taka.SukusukuTsumitate）は 1.0.0（2026-12 公開）から反映されています。**
+App Store ID 6841093681 で catalog にも登録済み（`sukusuku`）。他のアプリからも出ます。
+日本のこどもNISA が前提で、アプリ自体も日本語のみなので、catalog の文言は `ja` だけ。
+足りない言語は `ja` が代用されるので、英語・韓国語・簡体字でも日本語のまま出る。
 内蔵の既定値は 投資比較 / せいくらべ / えほんログ の3件。
 
 **投資比較（com.tkapps.tsumitatehikaku）も実装済みで、1.4.1 の公開から反映されます。**
