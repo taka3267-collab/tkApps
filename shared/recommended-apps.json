@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "iconBaseUrl": "https://taka3267-collab.github.io/tkApps/shared/",
   "catalog": {
     "diary": {
@@ -657,11 +657,11 @@
     "com.taka.EhonLog": [
       "bookdeck",
       "seikurabe",
-      "babymap",
       "sukusuku",
-      "--more--",
-      "train",
       "diary",
+      "--more--",
+      "babymap",
+      "train",
       "trippacy",
       "quicknote",
       "calculator",
