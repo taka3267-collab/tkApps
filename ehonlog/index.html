@@ -116,8 +116,6 @@
   .closing img.mark { width: 92px; height: 92px; border-radius: 23px; margin: 0 auto 18px; box-shadow: 0 16px 36px rgba(0,0,0,.22); }
   .closing h2 { font-size: 1.55rem; margin-bottom: 4px; }
   .closing p { opacity: .92; }
-  .closing .social-follow { margin: 8px 0 0; opacity: 1; }
-  .band.sky .social-follow a { display: inline-block; padding: 10px 4px; color: #182b34; text-decoration: underline; text-underline-offset: .2em; }
 
   footer { padding: 46px 0 40px; text-align: center; color: var(--ink-soft); font-size: .86rem; }
   footer nav { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px; }
@@ -152,6 +150,18 @@
     .sticky .who { flex: 1 1 auto; overflow: hidden; }
     .sticky b { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   }
+  .reel-band { background: #f1f8fa; }
+  .reel-kicker { color: #2b5c6c; font-size: .78rem; font-weight: 700; letter-spacing: .12em; margin-bottom: 8px; }
+  .reel-band .section-lead { color: #536770; }
+  .reel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 14px; margin: 24px 0; }
+  .reel-card { display: flex; flex-direction: column; gap: 7px; padding: 20px; color: #243d48; background: #fff; border: 1px solid #cddfe5; border-radius: 16px; text-decoration: none; }
+  .reel-card:hover { border-color: #477c90; }
+  .reel-card strong { font-size: 1.05rem; line-height: 1.55; }
+  .reel-label, .reel-watch { font-size: .82rem; color: #2b5c6c; font-weight: 700; }
+  .reel-note { color: #536770; font-size: .88rem; }
+  .reel-watch { margin-top: auto; padding-top: 5px; text-decoration: underline; text-underline-offset: .18em; }
+  .reel-follow { display: inline-block; padding: 9px 18px; background: #214f60; color: #fff; border-radius: 999px; font-weight: 700; text-decoration: none; }
+  .reel-follow:hover { background: #163b49; }
 </style>
 </head>
 <body>
@@ -363,6 +373,35 @@
   </div>
 </section>
 
+<section class="band reel-band" id="instagram" aria-labelledby="instagram-title">
+  <div class="wrap">
+    <p class="reel-kicker">INSTAGRAM &nbsp; / &nbsp; @ehonlog.app</p>
+    <h2 class="section-title" id="instagram-title">絵本のある毎日を、リールで。</h2>
+    <p class="section-lead">寝る前の読み聞かせや、図書館で借りた本のこと。親子で絵本を楽しむ小さな工夫を届けます。</p>
+    <div class="reel-grid">
+      <a class="reel-card" href="https://www.instagram.com/ehonlog.app/reel/DgmobmMso12/">
+        <span class="reel-label"><span aria-hidden="true">✦</span> 親子の思い出</span>
+        <strong>今年いちばん「もういっかい！」と言われた絵本は？</strong>
+        <span class="reel-note">思い浮かんだ一冊をコメントで。</span>
+        <span class="reel-watch">リールを見る <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/ehonlog.app/reel/DgmOAn_sw9w/">
+        <span class="reel-label"><span aria-hidden="true">✦</span> 図書館</span>
+        <strong>あの絵本、返すのいつだっけ？</strong>
+        <span class="reel-note">貸出レシート1枚で、返却日をまとめる。</span>
+        <span class="reel-watch">リールを見る <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/ehonlog.app/reel/DgmLHBqM3fA/">
+        <span class="reel-label"><span aria-hidden="true">✦</span> 読み聞かせ</span>
+        <strong>寝かしつけのあと、今日の絵本を残す。</strong>
+        <span class="reel-note">表紙を選んで記録。カレンダーで振り返る。</span>
+        <span class="reel-watch">リールを見る <span aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+    <a class="reel-follow" href="https://www.instagram.com/ehonlog.app/">Instagramでフォロー <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
 <section class="band sky">
   <div class="wrap closing">
     <img class="mark" src="icon.png" alt="" width="92" height="92">
@@ -371,7 +410,6 @@
     <a class="badge" href="https://apps.apple.com/jp/app/id6814893933">
       <img src="appstore-badge-ja-white.svg" alt="App Store からダウンロード" width="147" height="54">
     </a>
-    <p class="social-follow"><a href="https://www.instagram.com/ehonlog.app/">読み聞かせのヒントをInstagramで見る</a></p>
   </div>
 </section>
 
