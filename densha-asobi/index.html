@@ -1,122 +1,13 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>電車あそび - 電車連結シミュレーションゲーム | T.K Apps</title>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", sans-serif;
-      background: #eef8ff;
-      color: #12315a;
-      line-height: 1.8;
-    }
-    header {
-      background: linear-gradient(135deg, #0f8fe8 0%, #1f5fc7 58%, #ff8b1a 100%);
-      color: #fff;
-      padding: 52px 20px 44px;
-      text-align: center;
-    }
-    header .logo {
-      width: 92px;
-      height: 92px;
-      border-radius: 24px;
-      background: rgba(255,255,255,0.18);
-      border: 3px solid rgba(255,255,255,0.55);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 3.2rem;
-      margin-bottom: 16px;
-      box-shadow: 0 12px 28px rgba(0,0,0,0.18);
-    }
-    header h1 { font-size: 2.1rem; font-weight: 850; letter-spacing: 0.02em; }
-    header p { max-width: 680px; margin: 12px auto 0; opacity: 0.95; font-size: 1rem; }
-    main { max-width: 900px; margin: 0 auto; padding: 38px 20px 72px; }
-    section { margin-bottom: 34px; }
-    .card {
-      background: #fff;
-      border-radius: 18px;
-      padding: 28px;
-      box-shadow: 0 6px 24px rgba(31,95,199,0.12);
-      border: 1px solid rgba(31,95,199,0.12);
-    }
-    h2 { color: #1767c8; font-size: 1.2rem; margin-bottom: 14px; }
-    .lead { font-size: 1.05rem; color: #334; }
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      margin-top: 18px;
-    }
-    .feature {
-      background: #f3f9ff;
-      border: 2px solid #d5ecff;
-      border-radius: 14px;
-      padding: 16px;
-    }
-    .feature strong { display: block; color: #0d57b0; margin-bottom: 4px; }
-    .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
-    .button {
-      display: inline-block;
-      text-decoration: none;
-      color: #fff;
-      background: #1767c8;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-weight: 700;
-      box-shadow: 0 4px 0 #0b4385;
-    }
-    .button.secondary { background: #ff8b1a; box-shadow: 0 4px 0 #c25d00; }
-    .button.light { background: #26384f; box-shadow: 0 4px 0 #111d2b; }
-    ul { padding-left: 1.3em; }
-    li { margin: 7px 0; }
-    .note { color: #5d6b7a; font-size: 0.94rem; }
-    footer {
-      text-align: center;
-      color: #6b7890;
-      padding: 30px 20px;
-      font-size: 0.86rem;
-    }
-    a { color: #1767c8; }
-    @media (max-width: 600px) {
-      header h1 { font-size: 1.72rem; }
-      .card { padding: 22px; }
-    }
-  </style>
-</head>
-<body>
-<header>
-  <div class="logo" aria-hidden="true">🚆</div>
-  <h1>電車あそび</h1>
-  <p>電車を走らせたり、れんけつ・きりはなしを楽しめる、シンプルな電車連結シミュレーションゲームです。</p>
-</header>
-<main>
-  <section class="card">
-    <h2>アプリについて</h2>
-    <p class="lead">「電車あそび」は、いろいろなコースで電車を走らせながら、連結、切り離し、速度変更、車庫での編成づくりを楽しめるiOSアプリです。</p>
-    <div class="features">
-      <div class="feature"><strong>れんけつして走る</strong>ボタンを押すだけで車両が増え、長い編成を眺めて遊べます。</div>
-      <div class="feature"><strong>4つのコース</strong>はらっぱ、うみべ、ゆきやま、だいとかいの景色を楽しめます。</div>
-      <div class="feature"><strong>ずかんとしゃこ</strong>集めた電車を見たり、好きな編成を作ったりできます。</div>
-    </div>
-    <div class="buttons">
-      <a class="button" href="privacy-policy.html">プライバシーポリシー</a>
-      <a class="button light" href="terms.html">利用規約</a>
-    </div>
-    <p class="note" style="margin-top:16px;">App Store URLは公開後にこのページへ追記します。</p>
-  </section>
-
-  <section class="card">
-    <h2>サポート</h2>
-    <p>不具合、ご意見、ご要望がありましたら、以下のメールアドレスまでご連絡ください。</p>
-    <p style="margin-top:10px;">📧 <a href="mailto:tkapps.support@gmail.com?subject=%E9%9B%BB%E8%BB%8A%E3%81%82%E3%81%9D%E3%81%B3%E3%81%B8%E3%81%AE%E3%81%94%E6%84%8F%E8%A6%8B%E3%83%BB%E3%81%94%E8%A6%81%E6%9C%9B">tkapps.support@gmail.com</a></p>
-  </section>
-</main>
-<footer>
-  <p>&copy; 2026 T.K Apps</p>
-  <p><a href="../index.html">T.K Apps トップへ戻る</a></p>
-</footer>
-</body>
-</html>
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>でんしゃあそび｜つないで、はしって、空へ！</title><meta name="description" content="好きな電車をつないで出発！7つのコース、ドローンやカエルへの変身、写真のデコレーション。自由に遊べる電車運転あそびアプリ。iPhone・iPadで楽しもう。"><meta name="theme-color" content="#edf8ff"><meta property="og:title" content="でんしゃあそび｜つないで、はしって、空へ！"><meta property="og:description" content="電車も、空も、きみの遊び場。7つのコースへ出発しよう！"><meta property="og:image" content="https://taka3267-collab.github.io/tkApps/densha-asobi/assets/screenshots/train.webp"><link rel="icon" href="assets/app.webp"><link rel="stylesheet" href="landing.css"></head>
+<body><a class="skip" href="#main">本文へ</a><header class="nav"><a class="brand" href="#"><img src="assets/logo.webp" alt="でんしゃあそび" width="600" height="180"></a><nav aria-label="メインメニュー"><a href="#play">あそびかた</a><a href="#courses">コース</a><a href="#parents">おうちのかたへ</a></nav><a class="nav-store" href="https://apps.apple.com/jp/app/id6780509740">App Store ↗</a></header>
+<main id="main"><section class="hero"><div class="hero-copy"><p class="eyebrow">きょうの行き先は、きみしだい。</p><h1>つないで、はしって、<br><em>こんどは空へ。</em></h1><p class="intro">好きな電車をつなげたら、しゅっぱつ！<br>ドローンやカエルにも変身できる、<br>自由いっぱいの電車あそび。</p><a class="store" href="https://apps.apple.com/jp/app/id6780509740"><span>iPhone・iPadであそぼう</span>App Store でダウンロード <b>↗</b></a><p class="small">基本プレイ無料／広告・アプリ内課金あり</p></div><div class="hero-visual"><span class="bubble">ながーくつなげて、どこまでも！</span><button class="shot hero-shot" data-shot="assets/screenshots/train.webp" aria-label="電車のプレイ画面を拡大"><img src="assets/screenshots/train.webp" alt="海辺の線路を走るパンダ柄の長い電車のプレイ画面" width="1100" height="506" fetchpriority="high"><span class="zoom">＋ 大きくみる</span></button><div class="ticket"><span>きみだけの冒険きっぷ</span><b>ゆきさき：わくわくするほうへ →</b></div></div></section>
+<div class="numbers"><p><b>7</b>つのコース</p><p><b>73</b>種類のでんしゃ</p><p><b>210</b>種類のはっけん</p></div>
+<section class="section" id="play"><div class="section-head"><p class="eyebrow">PLAY YOUR WAY</p><h2>電車からはじまる、<br class="mobile">いろんな「あそび」。</h2><p>むずかしいルールはありません。<br>走ったり、とんだり。気になるほうへ、行ってみよう。</p></div><div class="feature-grid"><article class="feature wide"><button class="shot" data-shot="assets/screenshots/harappa.webp" aria-label="れんけつの画面を拡大"><img src="assets/screenshots/harappa.webp" alt="赤と青の電車を自由につないで遊ぶ画面" loading="lazy" width="1400" height="644"><span class="zoom">＋</span></button><div class="feature-copy"><span class="pill">01 / つなぐ</span><h3>好きな電車で、好きな編成。</h3><p>れんけつ・きりはなしも自由自在。<br>しゃこで自分だけの編成をつくろう。</p></div></article><article class="feature blue"><button class="shot" data-shot="assets/screenshots/wing.webp" aria-label="ウイングの画面を拡大"><img src="assets/screenshots/wing.webp" alt="ウイングに変身して峡谷の空を飛ぶプレイ画面" loading="lazy" width="1100" height="506"><span class="zoom">＋</span></button><div class="feature-copy"><span class="pill">02 / とぶ</span><h3>電車をおりたら、空の旅。</h3><p>ドローンで自由に飛んで、カエルで大ジャンプ。ウイングで滑空したり、ワイヤーで進んだり！</p></div></article><article class="feature yellow"><button class="shot" data-shot="assets/screenshots/jetcar.webp" aria-label="ジェットカーの画面を拡大"><img src="assets/screenshots/jetcar.webp" alt="ジェットカーでレースウェイを走るプレイ画面" loading="lazy" width="1100" height="506"><span class="zoom">＋</span></button><div class="feature-copy"><span class="pill">03 / はしる</span><h3>こんどはクルマに変身！</h3><p>ジェットカーでドリフト＆ジャンプ。レースウェイでは、1しゅうのタイムにも挑戦できます。</p></div></article></div></section>
+<section class="course-section" id="courses"><div class="section-head"><p class="eyebrow">NEXT STOP…</p><h2>7つの世界が、まっている。</h2><p>海も、雪山も、きらめく街も。<br>昼・夕方・夜で変わる景色の中を、のんびり走ろう。</p></div><div class="courses"><article class="course"><img src="assets/course-1.webp" alt="はらっぱラインのイメージ" loading="lazy" width="360" height="360"><span>01</span><h3>はらっぱライン</h3></article><article class="course"><img src="assets/course-2.webp" alt="うみべラインのイメージ" loading="lazy" width="360" height="360"><span>02</span><h3>うみべライン</h3></article><article class="course"><img src="assets/course-3.webp" alt="ゆきやまラインのイメージ" loading="lazy" width="360" height="360"><span>03</span><h3>ゆきやまライン</h3></article><article class="course"><img src="assets/course-4.webp" alt="だいとかいラインのイメージ" loading="lazy" width="360" height="360"><span>04</span><h3>だいとかいライン</h3></article><article class="course"><img src="assets/course-5.webp" alt="ぐるぐるレースウェイのイメージ" loading="lazy" width="360" height="360"><span>05</span><h3>ぐるぐるレースウェイ</h3></article><article class="course"><img src="assets/course-6.webp" alt="きょうこくラインのイメージ" loading="lazy" width="360" height="360"><span>06</span><h3>きょうこくライン</h3></article><article class="course"><img src="assets/course-7.webp" alt="でんきかいろラインのイメージ" loading="lazy" width="360" height="360"><span>07</span><h3>でんきかいろライン</h3></article></div><p class="course-note">↔ 横にスクロールしてコースを見てみよう<br>でんきかいろラインは、走りこむとあらわれるひみつのコース。画像はコースのイメージです。</p></section>
+<section class="section collect"><div class="collect-copy"><p class="eyebrow">FIND & COLLECT</p><h2>あっ、みつけた！<br>が、たからものに。</h2><p>景色の中の生きものや乗りものを見つけて、はっけんずかんへ。走って電車やメダルも集めよう。</p><p>コインがたまったらショップへ。写真のかざりや新しい電車、変身のわざと交換できます。</p><div class="mini-stats"><span>でんしゃずかん <b>73種類</b></span><span>はっけんずかん <b>210種類</b></span></div></div><button class="shot night-shot" data-shot="assets/screenshots/night.webp" aria-label="夜の街の画面を拡大"><img src="assets/screenshots/night.webp" alt="ライトがきらめく夜の街を走る電車のプレイ画面" loading="lazy" width="1100" height="506"><span class="zoom">＋ 大きくみる</span></button></section>
+<section class="rally section"><div class="rally-art"><img src="assets/medal.webp" alt="ミッションラリーの金色の記念メダル" loading="lazy" width="400" height="400"></div><div><span class="new">VERSION 1.3.0 で追加予定</span><h2>毎週、新しい<br>冒険きっぷ。</h2><p>ミッションラリーは、毎週月曜15時にお題がかわるあそび。いろいろなお題に挑戦して、コインを集めよう。</p><p>10このお題のうち7こをクリアすると、記念メダルを受け取れます。集めたメダルは3Dで回して、じっくりながめられます。</p><p class="small">参加・記念メダルの受取には通信が必要です。</p></div><div class="rolling"><img src="assets/ball.webp" alt="ローリングボール" loading="lazy" width="300" height="200"><div><b>新しいわざ「ローリングボール」も！</b><p>連打で回転をためて、一気に発射。ためジャンプや、機能強化「ウォールボール」で壁のぼりも楽しめます。</p></div></div></section>
+<section class="section photo"><button class="shot" data-shot="assets/screenshots/photo.webp" aria-label="写真デコレーションの画面を拡大"><img src="assets/screenshots/photo.webp" alt="撮った写真にシールを貼って飾る画面" loading="lazy" width="1100" height="506"><span class="zoom">＋ 大きくみる</span></button><div><p class="eyebrow">SAY CHEESE!</p><h2>お気に入りの瞬間を、<br>パシャッ。</h2><p>カメラを押すと、時間がストップ。好きな角度で写真を撮ったら、シールでデコレーション！</p><p>「みんなのアルバム」では、ほかの人の写真も見られます。</p></div></section>
+<section class="parents section" id="parents"><p class="eyebrow">FOR FAMILIES</p><h2>おうちのかたへ</h2><p class="parents-lead">お子さまの「やってみたい」を、自由なあそびに。</p><div class="parent-grid"><article><h3>登録なしで、すぐ出発。</h3><p>アカウント登録・ログインは不要です。チャットやユーザー同士のメッセージ機能はありません。</p></article><article><h3>あそび方を選べます。</h3><p>設定でドローン・カエルやロボダチョウをオフにして、電車を走らせるあそびだけにもできます。</p></article><article><h3>コインは、遊んで集めるもの。</h3><p>走行やミッションで集まるコインを、お金で買うことはできません。広告削除の買い切り課金があります。</p></article><article><h3>保護者確認を設けています。</h3><p>購入・お問い合わせ・外部リンクなどは、保護者確認の内側にあります。情報の取り扱いはポリシーをご覧ください。</p></article></div><div class="help-links"><a href="support.html">サポート・お問い合わせ ↗</a><a href="privacy-policy.html">プライバシーポリシー ↗</a><a href="terms.html">利用規約 ↗</a></div></section>
+<section class="last-stop"><img src="assets/logo.webp" alt="でんしゃあそび" loading="lazy" width="600" height="180"><h2>さあ、きみの電車で出発しよう。</h2><a class="store" href="https://apps.apple.com/jp/app/id6780509740"><span>iPhone・iPad 対応</span>App Store でダウンロード <b>↗</b></a></section></main><footer>© T.K Apps <a href="../index.html">T.K Apps のアプリ</a><span>掲載画面は開発中のものを含みます。</span></footer>
+<dialog id="viewer" aria-label="プレイ画面の拡大表示"><button class="close" aria-label="拡大表示を閉じる">×</button><img alt=""></dialog><script src="landing.js" defer></script></body></html>
