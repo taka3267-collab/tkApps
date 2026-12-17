@@ -43,7 +43,7 @@
 </header>
 
 <main>
-  <p class="updated">Last updated: November 12, 2026</p>
+  <p class="updated">Last updated: December 17, 2026</p>
 
   <div class="card">
     <h2>1. Introduction</h2>
@@ -65,7 +65,7 @@
 
   <div class="card">
     <h2>3. Where information is stored</h2>
-    <p>Your shelf, reading records and photos are stored on your device. The App does not send or store your reading records or photos on any server of our own, and there is no account to create.</p>
+    <p>Your shelf, reading records and photos are stored on your device. Unless you turn on "Connect with AI" (section 9), the App does not send or store your reading records on any server of our own. Photos are never sent. There is no account to create.</p>
     <p>If you use your operating system's backup, sharing or export features, you are responsible for how the information is handled where it ends up.</p>
   </div>
 
@@ -111,7 +111,23 @@
   </div>
 
   <div class="card">
-    <h2>9. Purchases</h2>
+    <h2>9. Connect with AI (optional, beta)</h2>
+    <p>Only if you turn on Settings &gt; Connect with AI, the App places a copy of your shelf on our link server so that an AI service you connect (for example, Muse by Meta) can read it. Book recommendations chosen by the AI are delivered back to the App's Search tab through the link server. Before you turn it on, the App shows what will be sent and where, and asks for your consent. Nothing is sent for users who do not turn it on.</p>
+    <table>
+      <tr><th>Item</th><th>Details</th></tr>
+      <tr><td>Sent to the link server</td><td>Book title, author, ISBN, series, reading status, rating, month finished, month added, page count, times read, and summaries of these (such as books finished per month). Tags only if you choose "Also send tags"</td></tr>
+      <tr><td>Not sent</td><td>Memos and reviews, photos, and anything that identifies you, such as your name or email address</td></tr>
+      <tr><td>Used to manage the link</td><td>A random identifier and key created for each link (stored in your iCloud Keychain), a per-book identifier derived from a value on your device that cannot be reversed, your App Store purchase record to confirm Premium (only the purchase ID and expiry are kept), and the names of connected AIs and when they last read your shelf</td></tr>
+      <tr><td>Received from the AI</td><td>Bibliographic details of recommended books (title, author, ISBN and so on), the reason for each recommendation, and books you marked "Not interested"</td></tr>
+    </table>
+    <p><strong>Where it is stored</strong>: The link server runs on Google Cloud (Firebase) in the Tokyo region. To prevent misuse, request counts keyed on the connecting IP address are recorded temporarily (hashed, and erased after about a day).</p>
+    <p><strong>Handling by AI services</strong>: Once an AI has read your shelf, the copy may remain in that service's conversations or memory and is handled under that service's privacy policy. We cannot erase it there. If needed, use that service's own features to delete it.</p>
+    <p><strong>Deletion</strong>: You can disconnect at any time from Settings &gt; Connect with AI. Disconnecting erases the shelf copy, delivered recommendations and AI keys from the link server, and AIs can no longer read your shelf. You can also disconnect a single AI. Links that go unused for 180 days are erased automatically. Link codes expire after 10 minutes.</p>
+    <p class="notice">Book titles and recommendation reasons are never written to server logs.</p>
+  </div>
+
+  <div class="card">
+    <h2>10. Purchases</h2>
     <p>The App may offer a paid plan (Premium) that includes hiding ads and CSV export. In-app purchases are processed through Apple's StoreKit and the App Store. We never receive or store your payment details, such as a credit card number.</p>
     <ul>
       <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
@@ -119,23 +135,25 @@
   </div>
 
   <div class="card">
-    <h2>10. Sharing with third parties</h2>
+    <h2>11. Sharing with third parties</h2>
     <p>We do not provide your information to third parties without your consent, except where required by law, where necessary to protect users or prevent misuse, or to the third-party services described in this policy.</p>
+    <p>With Connect with AI, a copy of your shelf reaches an AI service only after you consent, turn the feature on, and connect that AI yourself.</p>
   </div>
 
   <div class="card">
-    <h2>11. Deleting data</h2>
+    <h2>12. Deleting data</h2>
     <p>You can delete books, reading records, photos, tags and series from within the App. If you uninstall the App, the data it stored on your device is removed as your operating system specifies. To remove synced data, delete it in the App while signed in to iCloud, or turn off iCloud for the App in your device settings.</p>
     <p>Any CSV or backup files you exported are yours to manage and delete.</p>
+    <p>Information placed on the link server by Connect with AI is erased when you disconnect (section 9). Deleting the App alone does not erase it, so please disconnect first (if you do not, it is erased automatically after 180 days).</p>
   </div>
 
   <div class="card">
-    <h2>12. Changes to this policy</h2>
+    <h2>13. Changes to this policy</h2>
     <p>We may revise this policy as needed. When we do, we will publish it on this page and update the date above.</p>
   </div>
 
   <div class="card">
-    <h2>13. Contact</h2>
+    <h2>14. Contact</h2>
     <p>For questions or comments about this policy, please contact us.</p>
     <p>T.K Apps<br><a href="mailto:tkapps.support@gmail.com">tkapps.support@gmail.com</a></p>
   </div>
