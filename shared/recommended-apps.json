@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-17",
   "iconBaseUrl": "https://taka3267-collab.github.io/tkApps/shared/",
   "catalog": {
     "diary": {
@@ -523,14 +523,14 @@
       "train"
     ],
     "com.taka.Libroa": [
+      "diary",
       "focuscamera",
+      "--more--",
       "comicdeck",
       "animedeck",
       "gamedeck",
-      "--more--",
       "sukusuku",
       "seikurabe",
-      "diary",
       "quicknote",
       "ehonlog",
       "calculator",
