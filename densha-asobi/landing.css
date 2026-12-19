@@ -18,3 +18,5 @@
  .hero-art{grid-row:1;width:min(100%,540px);margin:auto;border-radius:18px}
  .hero{padding-top:22px}
 }
+
+.store.trial-play{background:#087762;box-shadow:0 5px 0 #075346;margin-top:14px}
