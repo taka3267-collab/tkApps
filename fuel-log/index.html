@@ -1,163 +1,261 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FuelLog | T.K Apps</title>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", sans-serif;
-      background: #f7f8f6;
-      color: #18221f;
-      line-height: 1.8;
-    }
-    header {
-      background: linear-gradient(135deg, #f56138 0%, #14a07d 100%);
-      color: #fff;
-      text-align: center;
-      padding: 56px 20px 48px;
-      border-bottom: 1px solid rgba(24,34,31,0.08);
-    }
-    header .back {
-      display: inline-block;
-      margin-bottom: 18px;
-      color: rgba(255,255,255,0.88);
-      text-decoration: none;
-      font-size: 0.9rem;
-    }
-    .app-mark {
-      width: 86px;
-      height: 86px;
-      margin: 0 auto 18px;
-      border-radius: 24px;
-      background: rgba(255,255,255,0.16);
-      border: 1px solid rgba(255,255,255,0.28);
-      display: grid;
-      place-items: center;
-      color: #fff;
-      font-size: 2.25rem;
-      box-shadow: 0 14px 32px rgba(24,34,31,0.18);
-    }
-    h1 { font-size: 2.45rem; font-weight: 800; letter-spacing: 0.02em; }
-    header p { margin-top: 10px; color: rgba(255,255,255,0.9); }
-    main { max-width: 900px; margin: 0 auto; padding: 44px 20px 76px; }
-    .hero-copy {
-      background: #fff;
-      border: 1px solid #e2e8e4;
-      border-radius: 18px;
-      padding: 30px;
-      box-shadow: 0 8px 28px rgba(24,34,31,0.08);
-      margin-bottom: 24px;
-    }
-    .hero-copy h2 { color: #d94f2f; font-size: 1.5rem; margin-bottom: 10px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
-    .card {
-      background: #fff;
-      border: 1px solid #e2e8e4;
-      border-radius: 16px;
-      padding: 22px;
-      box-shadow: 0 6px 22px rgba(24,34,31,0.07);
-    }
-    .card h3 { color: #16866d; font-size: 1.05rem; margin-bottom: 8px; }
-    .badge {
-      display: inline-block;
-      background: #fff0eb;
-      color: #d94f2f;
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 999px;
-      margin-right: 6px;
-      margin-top: 8px;
-    }
-    .privacy {
-      background: linear-gradient(135deg, #fff 0%, #f3fbf8 100%);
-      border: 1px solid #d7eee7;
-      border-radius: 18px;
-      padding: 28px;
-      margin-top: 24px;
-      box-shadow: 0 10px 30px rgba(24,34,31,0.08);
-    }
-    .privacy h2 { color: #16866d; font-size: 1.25rem; margin-bottom: 12px; }
-    ul { padding-left: 20px; }
-    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 24px; }
-    .link-card {
-      display: block;
-      background: #fff;
-      border: 1px solid #e2e8e4;
-      border-radius: 14px;
-      padding: 18px;
-      color: #18221f;
-      text-decoration: none;
-      box-shadow: 0 4px 18px rgba(24,34,31,0.06);
-    }
-    .link-card strong { display: block; color: #d94f2f; margin-bottom: 4px; }
-    footer { text-align: center; padding: 32px 20px; color: #75827d; font-size: 0.85rem; }
-    a { color: #d94f2f; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FuelLog - レシートを撮るだけの燃費記録アプリ | T.K Apps</title>
+<meta name="description" content="給油のレシートを撮るだけで、給油量・単価・金額・日付を読み取り、満タン法で燃費を計算するiPhone・iPadアプリ。推移のグラフ、ウィジェット、複数の車の管理にも対応。">
+<meta name="apple-itunes-app" content="app-id=6807242830">
+<link rel="canonical" href="https://taka3267-collab.github.io/tkApps/fuel-log/index.html">
+<link rel="icon" href="../icons/fuellog.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="FuelLog - レシートを撮るだけの燃費記録アプリ">
+<meta property="og:description" content="給油のレシートを撮るだけ。満タン法で燃費を計算し、推移をグラフで確認できます。">
+<meta property="og:url" content="https://taka3267-collab.github.io/tkApps/fuel-log/index.html">
+<meta property="og:image" content="https://taka3267-collab.github.io/tkApps/icons/fuellog.jpg">
+<meta name="theme-color" content="#d9484f">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17101c);--soft:light-dark(#fbeeee,#241829);--ink:light-dark(#23141f,#f7edf3);--sub:light-dark(#66505f,#c9b4c1);--line:light-dark(#ead7dc,#43304a);--wine:light-dark(#8f2f52,#ff9fb0);--indigo:#2b2f86;--coral:#ff6a4d}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:var(--wine)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.3;font-weight:800;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:clamp(1.65rem,4.4vw,2.6rem)}
+h3{font-size:1.15rem}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.in{max-width:1120px;margin-inline:auto}
+.lead{color:var(--sub);max-width:38em;margin-top:14px}
+.soft{background:var(--soft)}
+
+/* 冒頭 */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(128deg,#f8604a 0%,#b83a63 42%,#5d3388 72%,#2b2f86 100%);padding-bottom:0}
+.hero .needle{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero .copy{padding-bottom:clamp(48px,7vw,96px)}
+.top{position:relative;display:flex;justify-content:space-between;gap:16px;max-width:1120px;margin:-24px auto 36px;font-size:.9rem}
+.top a{color:#fff;text-decoration:none;padding:8px 0}
+.top a:hover{text-decoration:underline}
+.name{display:flex;align-items:center;gap:14px;font-weight:700;font-size:1.2rem}
+.name img{width:60px;height:60px;border-radius:14px;box-shadow:0 6px 18px rgba(45,12,45,.4)}
+h1{font-size:clamp(2.1rem,5.6vw,3.7rem);margin:22px 0 18px}
+.hero p{max-width:30em}
+.cta{display:inline-flex;align-items:center;min-height:54px;padding:12px 28px;margin-top:28px;border-radius:999px;background:#fff;color:#7a2450;font-weight:800;text-decoration:none;box-shadow:0 10px 26px rgba(45,12,45,.3)}
+.cta:hover{background:#ffeef0}
+.note{font-size:.86rem;margin-top:14px;opacity:.92}
+.phone{border-radius:44px;padding:9px;background:#1b1220;box-shadow:0 0 0 1px #ffffff40,0 26px 50px rgba(45,12,45,.32)}
+.phone img{width:100%;height:auto;border-radius:36px}
+.hero .phone{width:min(330px,100%);margin:0 auto -150px;align-self:end}
+
+/* レシート */
+.paper{display:grid;place-items:center;padding:36px 20px;border-radius:28px;background:linear-gradient(135deg,#ff9a80,#d5647f)}
+.paper>div{width:100%;max-width:300px;rotate:-3deg;filter:drop-shadow(0 12px 16px rgba(70,15,45,.35))}
+.scan{display:grid;grid-template-columns:minmax(0,.9fr) auto minmax(0,1.1fr);gap:clamp(16px,4vw,48px);align-items:center;margin-top:44px}
+.receipt{max-width:320px;width:100%;margin-inline:auto;padding:26px 24px 38px;background:#fffdf8;color:#2b2622;font:14px/1.9 ui-monospace,Menlo,"Hiragino Sans",monospace;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),92% 100%,84% calc(100% - 10px),76% 100%,68% calc(100% - 10px),60% 100%,52% calc(100% - 10px),44% 100%,36% calc(100% - 10px),28% 100%,20% calc(100% - 10px),12% 100%,4% calc(100% - 10px),0 100%)}
+.receipt b{display:block;text-align:center;font-size:16px}
+.receipt div{display:flex;justify-content:space-between;gap:8px}
+.receipt hr{border:0;border-top:1px dashed #a89d92;margin:8px 0}
+.receipt mark{background:#ffd3c8;color:inherit;padding:0 5px;border-radius:4px}
+.arrow{width:56px;color:var(--wine)}
+.fields{border:1px solid var(--line);border-radius:22px;background:var(--bg);overflow:hidden}
+.fields div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:15px 22px;border-bottom:1px solid var(--line)}
+.fields dd{white-space:nowrap;font-weight:800;font-size:1.25rem;font-variant-numeric:tabular-nums}
+.fields .you{background:light-dark(#8f2f52,#7a2548);color:#fff;border:0}
+.small{font-size:.86rem;color:var(--sub);margin-top:16px}
+
+/* 満タン法 */
+.calc{margin-top:40px;border-radius:28px;padding:clamp(22px,4vw,44px);background:linear-gradient(120deg,#2b2f86,#6a3488);color:#fff}
+.calc svg{width:100%;height:auto}
+.sum{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 18px;margin-top:20px;font-size:clamp(1.05rem,2.8vw,1.5rem);font-weight:700;font-variant-numeric:tabular-nums}
+.sum strong{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.2;color:#ffc2b3}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:32px}
+.two p,.list p{color:var(--sub);margin-top:6px}
+
+/* 画面 */
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,52px);margin-top:44px}
+.shots figure:nth-child(2){margin-top:44px}
+.shots .phone{border-radius:34px;padding:7px}.shots .phone img{border-radius:28px}
+figcaption{margin-top:18px;color:var(--sub);font-size:.95rem}
+figcaption b{display:block;color:var(--ink);font-size:1.1rem}
+
+/* 機能 */
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px);margin-top:32px}
+.list>div{padding:24px 0;border-top:1px solid var(--line)}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.sw i{width:30px;height:30px;border-radius:50%}
+
+/* 料金 */
+.plans{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;margin-top:36px}
+.plans>div{padding:clamp(24px,4vw,44px)}
+.free{background:var(--soft)}
+.pre{background:linear-gradient(135deg,#d9484f,#7c3580);color:#fff}
+.plans ul{padding-left:1.2em;margin-top:14px}
+.plans li{margin:7px 0}
+
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 0;font-weight:700;min-height:44px}
+details p{padding:0 0 22px;color:var(--sub);max-width:44em}
+.end{background:linear-gradient(128deg,#f8604a,#b83a63 45%,#2b2f86);color:#fff;text-align:center}
+footer{padding:36px max(5vw,20px) calc(36px + env(safe-area-inset-bottom,0px));text-align:center;font-size:.9rem;color:var(--sub)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margin-bottom:12px}
+footer a{padding:8px 0}
+@media(max-width:760px){
+  .hero .in,.scan,.two,.list,.plans{grid-template-columns:minmax(0,1fr)}
+  .hero .copy{padding-bottom:0}
+  .hero .phone{width:min(270px,74vw);margin-bottom:-170px}
+  .top{margin-bottom:24px}
+  .arrow{margin:auto;rotate:90deg}
+  .calc svg text{font-size:36px}
+  .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,20px));padding:4px max(5vw,20px) 16px}
+  .shots figure{flex:0 0 min(250px,70vw);scroll-snap-align:center}
+  .shots figure:nth-child(2){margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<header>
-  <a class="back" href="../index.html">← T.K Apps トップへ</a>
-  <div class="app-mark" aria-hidden="true">⛽</div>
-  <h1>FuelLog</h1>
-  <p>給油記録と燃費を、毎日見やすく残せるiOSアプリ</p>
+<header class="band hero">
+  <svg class="needle" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="5" stroke-linecap="round">
+      <path d="M610 760A390 390 0 0 1 1390 760" stroke-dasharray="1 30"/>
+      <path d="M570 760A430 430 0 0 1 1430 760" stroke-dasharray="1 112" stroke-width="13"/>
+    </g>
+    <path d="M250 742 1084 78q16-12 28 2t-1 28L322 802q-22 18-44-6l-32-30q-16-14 4-24z" fill="#fff" fill-opacity=".13"/>
+  </svg>
+  <nav class="top" aria-label="サイト内"><a href="../index.html">← T.K Apps</a><a href="#support">サポート</a></nav>
+  <div class="in">
+    <div class="copy">
+      <div class="name"><img src="../icons/fuellog.jpg" alt="" width="60" height="60">FuelLog</div>
+      <h1>レシートを撮るだけで、燃費がわかる。</h1>
+      <p>給油量も、単価も、金額も、日付も。レシートの写真から読み取ります。あとは走行距離を入れれば、満タン法で燃費を計算します。</p>
+      <a class="cta" href="https://apps.apple.com/jp/app/id6807242830">App Storeで入手</a>
+      <p class="note">無料（アプリ内課金あり）・iPhone / iPad・iOS 26以降・会員登録なし</p>
+    </div>
+    <div class="phone"><img src="images/home.jpg" width="600" height="1298" alt="FuelLogのホーム画面。最新の燃費14.0km/Lと、算出した区間が表示されている"></div>
+  </div>
 </header>
 
 <main>
-  <section class="hero-copy">
-    <h2>給油のたびに、車の調子が見えてくる。</h2>
-    <p>FuelLogは、給油量・金額・走行距離を記録して、最新の燃費や直近3ヶ月の平均燃費を確認できるiOSアプリです。レシート読み取り、車両別テーマ、ライト/ダークモードにも対応し、毎日の記録を気持ちよく続けられます。</p>
-    <span class="badge">iOS</span>
-    <span class="badge">給油記録</span>
-    <span class="badge">燃費管理</span>
-    <span class="badge">レシート読み取り</span>
-  </section>
+<section class="band">
+  <div class="in">
+    <h2>手で入れるのは、走行距離だけ</h2>
+    <p class="lead">給油所で受け取ったレシートを撮ると、必要な数字だけを拾って入力欄に入れます。読み取った値は、保存する前にレシートの写真と見比べて直せます。</p>
+    <div class="scan">
+      <div class="paper"><div><div class="receipt" role="img" aria-label="給油レシートの見本。数量35.00リットル、単価170円、合計5,950円">
+        <b>給油レシート（見本）</b>
+        <div><span>日付</span><mark>2026/12/20</mark></div><hr>
+        <div><span>レギュラー</span><span>現金</span></div>
+        <div><span>数量</span><mark>35.00L</mark></div>
+        <div><span>単価</span><mark>¥170</mark></div><hr>
+        <div><span>合計</span><mark>¥5,950</mark></div>
+      </div></div></div>
+      <svg class="arrow" viewBox="0 0 56 40" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h46M34 5l16 15-16 15"/></svg>
+      <dl class="fields">
+        <div><dt>給油日</dt><dd>2026/12/20</dd></div>
+        <div><dt>給油量</dt><dd>35.00 L</dd></div>
+        <div><dt>単価</dt><dd>170 円/L</dd></div>
+        <div><dt>金額</dt><dd>5,950 円</dd></div>
+        <div class="you"><dt>走行距離計（入力）</dt><dd>82,450 km</dd></div>
+      </dl>
+    </div>
+    <p class="small">読み取りは端末の中で行います。印字や撮り方によっては正しく読めないことがあるので、保存前にご確認ください。</p>
+  </div>
+</section>
 
-  <section class="grid">
-    <div class="card">
-      <h3>最新の燃費をすぐ確認</h3>
-      <p>満タン給油をもとに、直近の燃費を計算します。どの区間・距離・給油量から算出したかも確認できます。</p>
+<section class="band soft">
+  <div class="in">
+    <h2>どこから出た燃費なのか、見てわかる</h2>
+    <p class="lead">満タンにした給油から、次に満タンにした給油まで。その間に走った距離を、入れた燃料で割るのが満タン法です。FuelLogは燃費と一緒に、計算に使った区間・距離・給油量を表示します。</p>
+    <div class="calc">
+      <svg viewBox="0 0 800 210" role="img" aria-label="7月29日の満タンから8月29日の満タンまで613キロ走り、43.77リットル給油した例">
+        <path d="M110 150H690" stroke="#fff" stroke-opacity=".35" stroke-width="16" stroke-linecap="round"/>
+        <path d="M150 150H650" stroke="#fff" stroke-width="3" stroke-dasharray="18 16"/>
+        <g id="pump"><rect x="62" y="62" width="62" height="100" rx="10" fill="#ff7a5e"/><rect x="74" y="76" width="38" height="28" rx="4" fill="#fff"/><path d="M124 92q22 4 20 26v20q0 10 9 10t9-10V96l-14-16" fill="none" stroke="#ff7a5e" stroke-width="7" stroke-linecap="round"/></g>
+        <use href="#pump" x="590"/>
+        <g transform="translate(345 96)"><path d="M6 44q0-16 18-18l14-18q5-7 14-7h28q9 0 15 7l14 17q15 2 15 18v7H6z" fill="#ffc2b3"/><path d="M43 25 52 13h13v12zM71 13h10l11 12H71z" fill="#4a3185"/><g fill="#1f1640"><circle cx="34" cy="50" r="12"/><circle cx="97" cy="50" r="12"/></g><g fill="#fff"><circle cx="34" cy="50" r="4"/><circle cx="97" cy="50" r="4"/></g></g>
+        <g fill="#fff" font-size="23" font-weight="700" text-anchor="middle"><text x="100" y="40">7/29 満タン</text><text x="690" y="40">8/29 満タン</text><text x="400" y="66" font-size="30">613 km</text><text x="690" y="200">43.77 L 給油</text></g>
+      </svg>
+      <p class="sum"><span>613 km ÷ 43.77 L =</span><strong>14.0 km/L</strong></p>
     </div>
-    <div class="card">
-      <h3>直近3ヶ月の平均を把握</h3>
-      <p>短期的な変動に振り回されすぎず、最近の燃費傾向を見やすく表示します。</p>
+    <div class="two">
+      <div><h3>満タンにしなかった給油も大丈夫</h3><p>次に満タンにしたときの区間へ合算します。燃料が抜け落ちて、実際より良い燃費が出ることはありません。</p></div>
+      <div><h3>記録し忘れても立て直せます</h3><p>記録が抜けた区間は計算から外せます。間違った燃費が平均に混ざるのを防ぎます。</p></div>
     </div>
-    <div class="card">
-      <h3>レシート読み取りをサポート</h3>
-      <p>レシート画像から給油量や金額の入力を補助します。読み取り処理は端末内で行われます。</p>
-    </div>
-    <div class="card">
-      <h3>車両ごとに管理</h3>
-      <p>複数の車両を分けて管理できます。車両ごとにテーマカラーを設定し、単色または2色グラデーションを選べます。</p>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <section class="privacy">
-    <h2>大切な記録は端末の中に</h2>
-    <p>給油データやレシート画像は、原則として利用者の端末内に保存されます。開発者のサーバーへ給油記録やレシート画像を送信することはありません。</p>
-    <ul>
-      <li>給油量、金額、走行距離などを記録</li>
-      <li>警告とエラーで入力ミスに気づきやすくする</li>
-      <li>ライトモード、ダークモード、車両別テーマに対応</li>
-    </ul>
-  </section>
+<section class="band">
+  <div class="in">
+    <h2>続けるほど、車の調子が見えてくる</h2>
+    <div class="shots">
+      <figure><div class="phone"><img src="images/history.jpg" width="600" height="1298" loading="lazy" alt="履歴画面。給油の記録が写真付きで月ごとに並ぶ"></div><figcaption><b>写真で思い出せる履歴</b>給油の記録に、その日の景色を1枚添えられます。</figcaption></figure>
+      <figure><div class="phone"><img src="images/stats.jpg" width="600" height="1298" loading="lazy" alt="統計画面。直近3ヶ月の平均燃費と推移のグラフ"></div><figcaption><b>燃費の推移をグラフで</b>直近3ヶ月・直近1年・全期間を切り替えられます。</figcaption></figure>
+      <figure><div class="phone"><img src="images/totals.jpg" width="600" height="1298" loading="lazy" alt="統計画面の続き。最高燃費と最低燃費、期間の燃料代や走行距離の合計"></div><figcaption><b>燃料代の合計もひと目で</b>給油量、平均単価、走行距離もまとめて確認できます。</figcaption></figure>
+    </div>
+    <p class="small">画面はサンプルの記録を入れたものです。</p>
+  </div>
+</section>
 
-  <section class="links">
-    <a class="link-card" href="privacy-policy.html">
-      <strong>プライバシーポリシー</strong>
-      給油データ、レシート画像、広告、課金、端末内処理の取り扱いについて
-    </a>
-    <a class="link-card" href="terms.html">
-      <strong>利用規約</strong>
-      アプリ利用時の注意事項、燃費計算、免責事項について
-    </a>
-  </section>
+<section class="band soft">
+  <div class="in">
+    <h2>給油のたびに使うから、手間を減らす工夫を</h2>
+    <div class="list">
+      <div><h3>アプリを探さずに撮影</h3><p>アイコンの長押し、アクションボタン、Siri、ショートカットからレシートの撮影を始められます。</p></div>
+      <div><h3>ホーム画面ウィジェット</h3><p>最新の燃費を、アプリを開かずに確認できます。</p></div>
+      <div><h3>入力ミスを保存前にお知らせ</h3><p>走行距離が前回より減っている、給油量がタンク容量を超えている、燃費が普段とかけ離れている。そんな入力に気づけます。</p></div>
+      <div><h3>自己ベストと節目をお祝い</h3><p>燃費の最高記録や、記録件数の節目をお知らせします。</p></div>
+      <div><h3>車ごとに記録と色を分ける</h3><p>無料で2台まで登録でき、車ごとにテーマカラーを選べます。ダークモードにも対応しています。</p>
+        <div class="sw" aria-hidden="true"><i style="background:linear-gradient(135deg,#c8452f,#5b3390)"></i><i style="background:#b8480f"></i><i style="background:#a32035"></i><i style="background:#8a5a00"></i><i style="background:#22702f"></i><i style="background:#0c6b6b"></i><i style="background:#135a9c"></i><i style="background:#4338a0"></i><i style="background:#a8326e"></i><i style="background:#434a55"></i></div></div>
+      <div><h3>機種変更にも引き継げる</h3><p>iCloud同期をオンにすると、同じApple アカウントのiPhoneとiPadで記録を引き継げます（添えた写真は対象外です）。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>基本の機能は、無料のまま使えます</h2>
+    <div class="plans">
+      <div class="free"><h3>無料</h3><ul><li>レシートの読み取り</li><li>燃費の計算、統計、グラフ</li><li>iCloud同期</li><li>すべてのテーマカラー</li><li>バックアップからの復元</li><li>車は2台まで</li></ul><p class="small">広告が表示されます。</p></div>
+      <div class="pre"><h3>FuelLog プレミアム（買い切り）</h3><ul><li>広告が表示されなくなります</li><li>バックアップを書き出せます（写真も含みます）</li><li>CSVで書き出せます</li><li>車を10台まで登録できます</li></ul><p style="margin-top:16px">定期購読ではありません。お支払いは一度だけです。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft">
+  <div class="in">
+    <h2>給油の記録は、あなたの端末に</h2>
+    <p class="lead">給油の記録もレシートの画像も、開発者のサーバーには送りません。レシートの画像はアプリに保存せず、入力画面を閉じた時点で破棄します。</p>
+    <p class="lead">広告の表示にはGoogle AdMobを使います。またバージョン1.0.4からは、改善のためにGoogle Analytics for Firebaseで、使われた機能の種類や回数を集計します。給油量・金額・走行距離・写真・メモは含まず、設定でいつでも止められます。くわしくは<a href="privacy-policy.html">プライバシーポリシー</a>をご覧ください。</p>
+  </div>
+</section>
+
+<section class="band" id="support">
+  <div class="in">
+    <h2>よくある質問とサポート</h2>
+    <div style="margin-top:28px">
+      <details open><summary>1回記録したのに、燃費が表示されません</summary><p>燃費は、2回目の満タン給油を記録すると表示されます。計算には、区間の始まりと終わりの2回の満タン給油が必要なためです。</p></details>
+      <details><summary>レシートがうまく読み取れません</summary><p>レシート全体が入るように、明るい場所で正面から撮ってみてください。読み取れなかった項目は手で入力できます。レシートがなくても「手動で入力」から記録できます。</p></details>
+      <details><summary>機種変更のとき、記録はどうなりますか</summary><p>設定でiCloud同期をオンにすると、同じApple アカウントの新しい端末に記録を引き継げます。写真も移したい場合は、プレミアムのバックアップの書き出しをお使いください。復元は無料です。</p></details>
+      <details><summary>プレミアムを購入したのに反映されません</summary><p>設定の「FuelLog プレミアム」を開き、右上の「復元」を押してください。購入時と同じApple アカウントでサインインしている必要があります。</p></details>
+      <details><summary>利用状況の集計を止めたい</summary><p>設定の「利用状況を送る」をオフにしてください（バージョン1.0.4以降）。</p></details>
+    </div>
+    <p style="margin-top:28px">解決しないときは、<a href="mailto:tkapps.support@gmail.com">tkapps.support@gmail.com</a> までご連絡ください。</p>
+  </div>
+</section>
+
+<section class="band end">
+  <h2>次の給油から、始めませんか</h2>
+  <a class="cta" href="https://apps.apple.com/jp/app/id6807242830">App Storeで入手</a>
+</section>
 </main>
 
 <footer>
-  <p>&copy; 2026 T.K Apps</p>
+  <nav aria-label="関連ページ"><a href="privacy-policy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a><a href="../index.html">T.K Appsのほかのアプリ</a></nav>
+  <p>© 2026 T.K Apps</p>
 </footer>
 </body>
 </html>
