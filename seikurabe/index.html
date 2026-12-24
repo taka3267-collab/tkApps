@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>子どもアルバム日記 せいくらべ | 写真から始める、わが家の成長日記</title>
-  <meta name="description" content="撮った写真を選ぶだけで、その日の日記に。子どもの毎日をカレンダーとアルバムで残せるiPhoneアプリ「せいくらべ」。身長・体重の記録もいっしょに。">
+  <meta name="description" content="撮った写真を選ぶだけで、その日の日記に。子どもの毎日をカレンダーとアルバムで残せるiPhoneアプリ「せいくらべ」。身長・体重の記録もいっしょに。身長計といっしょに撮った写真から、身長を読み取れます。">
   <meta property="og:title" content="子どもアルバム日記 せいくらべ">
   <meta property="og:description" content="撮った写真を選ぶだけで、その日の日記に。">
   <meta property="og:image" content="images/ph-family-cake.jpg">
@@ -88,6 +88,13 @@
     .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     .chips span { font-size: .8rem; background: var(--card); border: 1px solid var(--line); padding: 3px 12px; border-radius: 999px; }
 
+    .f-num .new { display: inline-block; margin-left: 8px; font-size: .7rem; letter-spacing: .08em; color: #fff; background: var(--accent); padding: 1px 9px; border-radius: 999px; vertical-align: 1px; }
+    .news { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: .88rem; font-weight: 700; text-decoration: none; background: var(--card); border: 1px solid var(--line); padding: 6px 14px 6px 6px; border-radius: 999px; }
+    .news b { font-size: .7rem; letter-spacing: .08em; color: #fff; background: var(--accent); padding: 2px 9px; border-radius: 999px; }
+    .more { max-width: 900px; margin: 0 auto; }
+    .more .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .fine { font-size: .8rem; color: var(--ink-soft); margin-top: 12px; }
+
     .wide { padding: 0; }
     .wide .wrap { position: relative; }
     .wide .photo { border-radius: 28px; overflow: hidden; aspect-ratio: 21 / 9; }
@@ -141,7 +148,7 @@
       .feature.rev .f-media { order: 0; }
       .feature { margin-bottom: 64px; }
       .f-media .phone { width: 220px; }
-      .grid3, .step-list, .plans { grid-template-columns: 1fr; }
+      .grid3, .step-list, .plans, .more .grid2 { grid-template-columns: 1fr; }
       section { padding: 64px 0; }
       .wide .photo { aspect-ratio: 4 / 3; }
       .wide .cap { position: relative; left: auto; bottom: auto; margin: -40px 16px 0; }
@@ -169,6 +176,7 @@
           <span><small>ダウンロードは</small>App Store</span>
         </a>
         <p class="note">無料・iPhone / iPad 対応・アカウント登録なし</p>
+        <a class="news" href="#height"><b>NEW</b>写真から身長を読みとれるように</a>
       </div>
       <div class="hero-visual">
         <div class="hero-photo"><img src="images/ph-family-cake.jpg" alt="誕生日ケーキを囲む家族"></div>
@@ -232,6 +240,41 @@
           <p>測った日は日記に身長と体重を書き添えるだけ。グラフで成長の線をたどれます。名前の由来の「せいくらべ」は、今も大事な機能です。</p>
         </div>
       </div>
+
+      <div class="feature" id="height">
+        <div class="f-media"><div class="phone"><img src="images/07-height-chart.jpg" alt="身長計で測るときの撮り方の説明画面"></div></div>
+        <div>
+          <span class="f-num">05<span class="new">NEW</span></span>
+          <h3>身長計といっしょに<br>撮るだけで記録</h3>
+          <p>壁の身長計の横に立ってもらって、パシャリ。写真に写った目もりの数字を読みとって、身長を日記に入れます。前に撮った写真からも選べて、きょうだいが並んで写っていれば、まとめて測れます。</p>
+          <div class="chips"><span>いま撮る</span><span>撮ってある写真から選ぶ</span><span>きょうだいまとめて</span></div>
+        </div>
+      </div>
+
+      <div class="feature rev">
+        <div class="f-media"><div class="phone"><img src="images/08-height-camera.jpg" alt="身長計なしで測るときの撮り方の説明画面"></div></div>
+        <div>
+          <span class="f-num">06<span class="new">NEW</span></span>
+          <h3>身長計がなくても、<br>カメラで測れる</h3>
+          <p>カメラで床を見つけてから、2mほど離れて全身を撮るだけ。身長の目安がわかります。撮った写真は、そのまま日記にも残せます。</p>
+          <p class="fine">読みとった身長は目安です。確かめてから記録してください。読みとりはすべて端末の中で行い、写真が外に送られることはありません。</p>
+        </div>
+      </div>
+
+      <div class="more">
+        <div class="grid2">
+          <div class="card">
+            <div class="ico" style="background:#fff2d1">💡</div>
+            <h3>記録のヒント <span class="f-num"><span class="new" style="margin-left:4px">NEW</span></span></h3>
+            <p>日記タブに、写真の撮り方や日記の残し方のコツが週替わりで1枚届きます。お子さんの月齢に合わせた内容です。設定からすべてのヒントを見たり、表示を止めたりできます。</p>
+          </div>
+          <div class="card">
+            <div class="ico" style="background:#e5f4ea">☁️</div>
+            <h3>iCloud の写真も候補に <span class="f-num"><span class="new" style="margin-left:4px">NEW</span></span></h3>
+            <p>iCloud 写真にだけ保存されていて、iPhone の中にない写真も、日記を書くときの候補に出るようになりました。</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -262,7 +305,7 @@
         <div class="card">
           <div class="ico" style="background:#ffe6de">🧠</div>
           <h3>写真の判定も端末で</h3>
-          <p>子どもの写真を見つける処理はiPhoneの中で行います。写真が外に出ることはありません。</p>
+          <p>子どもの写真を見つける処理も、写真から身長を読みとる処理も、iPhoneの中で行います。写真が外に出ることはありません。</p>
         </div>
       </div>
     </div>
@@ -287,7 +330,7 @@
       <div class="sec-head">
         <span class="kicker">PRICE</span>
         <h2>基本の機能は、すべて無料</h2>
-        <p>広告を消したいときだけ、プレミアムをどうぞ。</p>
+        <p>広告なしで使いたいときや、2人目からの身長・体重をたくさん残したいときに、プレミアムをどうぞ。</p>
       </div>
       <div class="plans">
         <div class="card plan">
@@ -296,7 +339,8 @@
           <ul>
             <li>日記・アルバム・カレンダー</li>
             <li>写真の候補表示</li>
-            <li>身長・体重のグラフ</li>
+            <li>写真からの身長の読みとり</li>
+            <li>身長・体重のグラフ（1人目は無制限、2人目からは3件まで）</li>
             <li>きょうだいの登録</li>
           </ul>
         </div>
@@ -305,6 +349,7 @@
           <div class="price" style="font-size:1.1rem">月額・年額・買い切り</div>
           <ul>
             <li>無料版のすべての機能</li>
+            <li>2人目からの身長・体重も無制限</li>
             <li>広告を表示しない</li>
           </ul>
           <p class="note">価格はアプリ内でご確認ください。</p>
@@ -321,6 +366,8 @@
       </div>
       <div class="faq">
         <details><summary>写真はアプリにコピーされますか？</summary><p>日記に選んだ写真だけがアプリ内に保存されます。写真ライブラリの元の写真はそのまま残ります。</p></details>
+        <details><summary>写真から読みとった身長は正確ですか？</summary><p>写真から計算した目安です。スマホを子どもの頭と同じ高さで構えると、ずれが小さくなります。結果を確かめてから記録してください。医療上の測定や診断に使うものではありません。</p></details>
+        <details><summary>身長計がないと使えませんか？</summary><p>「身長計なしで測る」を選ぶと、カメラで床を見つけて測れます。AR（拡張現実）に対応した iPhone・iPad で使えます。</p></details>
         <details><summary>機種変更のときはどうすればいいですか？</summary><p>設定画面からバックアップを書き出し、新しい端末で読み込めます。</p></details>
         <details><summary>以前の「せいくらべ」の記録は残っていますか？</summary><p>はい。アップデート後も、これまでの身長・体重の記録はそのまま日記として表示されます。</p></details>
         <details><summary>毎日書かないといけませんか？</summary><p>いいえ。書きたい日だけで大丈夫です。あとからカレンダーで写真を見返して、まとめて書くこともできます。</p></details>
