@@ -4,175 +4,126 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trippacy - Photo Travel Diary | T.K Apps</title>
-  <meta name="description" content="An iOS app that turns the photos in your camera roll into a diary of your outings, using their date and location. Your records stay on your device.">
+  <meta name="description" content="An iOS app that turns the photos in your camera roll into a stamp book of your trips, using their date and location. Your records stay on your device.">
+  <meta name="theme-color" content="#0e6a70">
+  <meta property="og:title" content="Trippacy - Photo Travel Diary | T.K Apps">
+  <meta property="og:description" content="An iOS app that turns the photos in your camera roll into a stamp book of your trips, using their date and location. Your records stay on your device.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://taka3267-collab.github.io/tkApps/trippacy/index-en.html">
+  <meta property="og:image" content="https://taka3267-collab.github.io/tkApps/trippacy/icon.png">
+  <link rel="alternate" hreflang="ja" href="https://taka3267-collab.github.io/tkApps/trippacy/index.html">
+  <link rel="alternate" hreflang="en" href="https://taka3267-collab.github.io/tkApps/trippacy/index-en.html">
   <link rel="icon" href="icon.png">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", sans-serif;
-      background: #fbf7ef;
-      color: #3a2a20;
-      line-height: 1.8;
-    }
-    header {
-      background: linear-gradient(135deg, #fff1e2 0%, #fde3d3 100%);
-      text-align: center;
-      padding: 56px 20px 48px;
-      border-bottom: 1px solid #f1dfcf;
-    }
-    header .back { display: inline-block; margin-bottom: 18px; color: #8a6f5e; text-decoration: none; font-size: 0.9rem; }
-    .app-icon {
-      width: 96px; height: 96px; margin: 0 auto 18px; border-radius: 22px;
-      box-shadow: 0 14px 32px rgba(194, 80, 42, 0.25); display: block;
-    }
-    h1 { font-size: 2.3rem; font-weight: 800; letter-spacing: 0.02em; }
-    header p { margin-top: 10px; color: #8a6f5e; }
-    .store {
-      display: inline-block; margin-top: 22px; background: #c2502a; color: #fff;
-      text-decoration: none; font-weight: 700; padding: 12px 26px; border-radius: 999px;
-      box-shadow: 0 8px 20px rgba(194, 80, 42, 0.25);
-    }
-    main { max-width: 900px; margin: 0 auto; padding: 44px 20px 76px; }
-    .hero-copy, .card, .section {
-      background: #fffdf8; border: 1px solid #f0e4d6; border-radius: 18px;
-      box-shadow: 0 8px 28px rgba(120, 70, 30, 0.07);
-    }
-    .hero-copy { padding: 30px; margin-bottom: 24px; }
-    .hero-copy h2, .section h2 { color: #c2502a; font-size: 1.4rem; margin-bottom: 10px; }
-    .badge {
-      display: inline-block; background: #fbe9dc; color: #b04722; font-size: 0.8rem; font-weight: 700;
-      padding: 3px 10px; border-radius: 999px; margin-right: 6px; margin-top: 10px;
-    }
-    .shots {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 28px 0;
-    }
-    .shots img {
-      width: 100%; border-radius: 20px; border: 1px solid #efe2d3;
-      box-shadow: 0 8px 22px rgba(120, 70, 30, 0.1);
-    }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
-    .card { padding: 22px; }
-    .card h3 { color: #c2502a; font-size: 1.05rem; margin-bottom: 8px; }
-    .section { padding: 28px; margin-top: 24px; }
-    .section h2 { font-size: 1.2rem; }
-    ul { padding-left: 20px; }
-    dl dt { font-weight: 700; margin-top: 14px; }
-    dl dd { color: #5d4a3e; }
-    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 24px; }
-    .link-card {
-      display: block; background: #fffdf8; border: 1px solid #f0e4d6; border-radius: 14px; padding: 18px;
-      color: #3a2a20; text-decoration: none; box-shadow: 0 4px 18px rgba(120, 70, 30, 0.06);
-    }
-    .link-card strong { display: block; color: #c2502a; margin-bottom: 4px; }
-    .lang { position: absolute; top: 16px; right: 20px; font-size: 0.85rem; color: #8a6f5e; text-decoration: none; border: 1px solid #ecd6c4; border-radius: 999px; padding: 4px 12px; background: #fffaf3; }
-    header { position: relative; }
-    footer { text-align: center; padding: 32px 20px; color: #a08c7e; font-size: 0.85rem; }
-    a { color: #c2502a; }
-    @media (max-width: 640px) {
-      h1 { font-size: 1.8rem; }
-      .shots { grid-template-columns: repeat(2, 1fr); }
-      .hero-copy, .section { padding: 22px 18px; }
-    }
-  </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header>
-  <a class="lang" href="index.html" hreflang="ja" lang="ja">日本語</a>
-  <a class="back" href="../index.html">← T.K Apps</a>
-  <img class="app-icon" src="icon.png" alt="">
-  <h1>Trippacy</h1>
-  <p>Photo Travel Diary — your camera roll, turned into a diary of your outings</p>
-  <a class="store" href="https://apps.apple.com/app/id6831562941">View on the App Store</a>
+<header class="hero">
+  <svg class="hills back-hills" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#2b8c88" d="M0 190C170 90 330 110 520 190S880 250 1050 130 1330 60 1440 110V400H0Z"/></svg>
+  <div class="sun" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav class="bar"><span class="brand"><img src="icon.png" alt="" width="40" height="40">Trippacy</span><a href="../index.html">T.K Apps</a><a href="index.html" hreflang="ja" lang="ja">日本語</a></nav>
+    <div class="scene">
+      <div class="words">
+        <h1><span>Your trips,</span> <span>turned into</span> <span>stamps.</span></h1>
+        <p class="lead">Trippacy uses the date and location saved in your photos to work out when and where you went. All you write is what comes back to you.</p>
+        <a class="cta" href="https://apps.apple.com/app/id6831562941">View on the App Store</a>
+        <p class="fine">Free. For iPhone and iPad, no account needed</p>
+      </div>
+      <div class="stage">
+        <div class="phone"><img src="img/list-en.jpg" alt="The Outings screen, filled with stamps" width="600" height="1304"></div>
+        <div class="stamp-holder"><span class="stamp"><span class="face"><img src="img/kyoto.jpg" alt="" width="480" height="516"><span class="name">Autumn in Kyoto</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="12">Kyoto</text><text x="50" y="55.5" font-size="14.5">2026.11.1</text><text x="50" y="77" font-size="11">Japan</text></svg></span></div>
+      </div>
+    </div>
+  </div>
+  <svg class="hills" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#7fb48d" d="M0 150C200 40 380 70 610 150S1080 190 1440 60V300H0Z"/>
+    <path fill="#0a4c52" d="M0 210C240 120 430 150 700 215S1180 230 1440 140V300H0Z"/>
+    <path fill="#f0702d" d="M0 262C300 190 620 215 860 262S1240 285 1440 236V300H0Z"/>
+    <path fill="none" stroke="#fffdf8" stroke-width="7" stroke-linecap="round" stroke-dasharray=".1 19" vector-effect="non-scaling-stroke" d="M60 282C260 236 420 262 560 240S640 170 800 186 1010 236 1130 190 1240 120 1330 112"/>
+  </svg>
 </header>
 
 <main>
-  <section class="hero-copy">
-    <h2>A diary, without writing.</h2>
-    <p>Trippacy uses the date and location saved in your photos to put together the places you visited and the route you took. No need to take notes on the go. Just pick the dates, check the result, and save. Later, look at your photos and add a few words about what you remember.</p>
-    <p>The name combines Trip, Privacy, and Legacy. Your records stay only on your device.</p>
-    <p style="font-size:0.9rem;color:#8a6f5e;">The app is available in English and Japanese.</p>
-    <span class="badge">iPhone &amp; iPad</span>
-    <span class="badge">Diary</span>
-    <span class="badge">Travel</span>
-    <span class="badge">Map</span>
-    <span class="badge">No account</span>
-  </section>
-
-  <div class="shots">
-    <img src="shot-en-1.jpg" alt="Outings grouped by month">
-    <img src="shot-en-2.jpg" alt="Outing calendar">
-    <img src="shot-en-3.jpg" alt="Outing details and places visited">
-    <img src="shot-en-4.jpg" alt="Retrace screen">
-  </div>
-
-  <section class="grid">
-    <div class="card">
-      <h3>Automatic records from photos</h3>
-      <p>Pick a day trip or overnight dates, and Trippacy creates the places you visited and an estimated route from your photos. Place names are added automatically.</p>
-    </div>
-    <div class="card">
-      <h3>Look back like a diary</h3>
-      <p>Outings are grouped by month with the date and day of the week. Write a few words in your memory notes, add tags, and search by keyword or tag.</p>
-    </div>
-    <div class="card">
-      <h3>Retrace on the map</h3>
-      <p>See all your outings on one map. “Retrace” moves across the map in the order you visited, showing your photos along the way.</p>
-    </div>
-    <div class="card">
-      <h3>Look back in the calendar</h3>
-      <p>See the days you went out at a glance. You can also start a record from days with photos you haven't recorded yet.</p>
-    </div>
-    <div class="card">
-      <h3>Records stay on your device</h3>
-      <p>All photo analysis happens on your device. Photos and records are never sent to a server, and no account is needed.</p>
+  <section class="album">
+    <div class="wrap album-grid">
+      <div>
+        <h2 data-count-title data-finished="All in your stamp book." aria-live="polite"><span class="count">6</span> <span data-one="trip">trips</span> still to add.</h2>
+        <p class="lead">The gray stamps are trips asleep in your photos. Tap one to add it to the book.</p>
+        <p class="lead fine">In the app, Find Past Trips groups photos taken away from your usual places into trips. Nothing is saved until you choose one.</p>
+        <button type="button" class="again">Start over</button>
+      </div>
+      <div class="sheet">
+        <button type="button" aria-label="Autumn in Kyoto: add to the stamp book"><span class="stamp"><span class="face"><img src="img/kyoto.jpg" alt="" width="480" height="516"><span class="name">Autumn in Kyoto</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="12">Kyoto</text><text x="50" y="55.5" font-size="14.5">2026.11.1</text><text x="50" y="77" font-size="11">Japan</text></svg></span></button>
+        <button type="button" aria-label="Ginzan Onsen: add to the stamp book"><span class="stamp"><span class="face"><img src="img/ginzan.jpg" alt="" width="480" height="516"><span class="name">Ginzan Onsen</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="9">Obanazawa</text><text x="50" y="55.5" font-size="13">2026.10.17</text><text x="50" y="77" font-size="11">Japan</text></svg></span></button>
+        <button type="button" aria-label="Yanbaru drive: add to the stamp book"><span class="stamp"><span class="face"><img src="img/okinawa.jpg" alt="" width="480" height="516"><span class="name">Yanbaru drive</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="9">Nakijin</text><text x="50" y="55.5" font-size="14.5">2026.8.12</text><text x="50" y="77" font-size="11">Okinawa</text></svg></span></button>
+        <button type="button" aria-label="Touring Austria: add to the stamp book"><span class="stamp"><span class="face"><img src="img/austria.jpg" alt="" width="480" height="516"><span class="name">Touring Austria</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="9">Salzburg</text><text x="50" y="55.5" font-size="14.5">2026.6.20</text><text x="50" y="77" font-size="11">Austria</text></svg></span></button>
+        <button type="button" aria-label="Shanghai lights: add to the stamp book"><span class="stamp"><span class="face"><img src="img/shanghai.jpg" alt="" width="480" height="516"><span class="name">Shanghai lights</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="9">Shanghai</text><text x="50" y="55.5" font-size="13">2025.12.27</text><text x="50" y="77" font-size="11">China</text></svg></span></button>
+        <button type="button" aria-label="Santorini sunset: add to the stamp book"><span class="stamp"><span class="face"><img src="img/santorini.jpg" alt="" width="480" height="516"><span class="name">Santorini sunset</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="9">Santorini</text><text x="50" y="55.5" font-size="14.5">2025.9.15</text><text x="50" y="77" font-size="11">Greece</text></svg></span></button>
+      </div>
     </div>
   </section>
 
-  <section class="section">
-    <h2>Premium</h2>
-    <p>All features are free. Premium (in-app purchase) removes ads.</p>
-    <ul>
-      <li>Monthly plan</li>
-      <li>Yearly plan (1-week free trial)</li>
-      <li>Lifetime (one-time purchase)</li>
-    </ul>
-    <p style="margin-top:10px;font-size:0.9rem;color:#8a6f5e;">Prices are shown in the app and on the App Store for your region. Subscriptions can be canceled in your App Store account settings.</p>
+  <section class="map">
+    <div class="wrap map-grid">
+      <div>
+        <h2>Go back, in the order you went.</h2>
+        <p class="lead">Tap Retrace to travel the map from place to place, with your photos and the words you wrote.</p>
+        <div class="route">
+          <svg class="path" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M10 60C14 22 30 18 48 30S80 34 88 62" fill="none" stroke="#d9401f" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 13" vector-effect="non-scaling-stroke"/>
+          </svg>
+        <div class="stop s1"><span class="stamp"><span class="face"><img src="img/kyoto.jpg" alt="" width="480" height="516"><span class="name">Fushimi Inari</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="12">Kyoto</text><text x="50" y="55.5" font-size="14.5">2026.11.1</text><text x="50" y="77" font-size="11">Japan</text></svg></span><time>9:10</time></div>
+        <div class="stop s2"><span class="stamp"><span class="face"><img src="img/bamboo.jpg" alt="" width="480" height="516"><span class="name">Bamboo path</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="12">Kyoto</text><text x="50" y="55.5" font-size="14.5">2026.11.1</text><text x="50" y="77" font-size="11">Japan</text></svg></span><time>12:40</time></div>
+        <div class="stop s3"><span class="stamp"><span class="face"><img src="img/kifune.jpg" alt="" width="480" height="516"><span class="name">Kifune Shrine</span></span><span class="ring"></span><svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41.5"/><path d="M10.5 37h79M10.5 63h79" fill="none"/><text x="50" y="30" font-size="12">Kyoto</text><text x="50" y="55.5" font-size="14.5">2026.11.1</text><text x="50" y="77" font-size="11">Japan</text></svg></span><time>15:50</time></div>
+        </div>
+        <p class="fine">The line is an estimated route connecting where your photos were taken, in time order.</p>
+      </div>
+      <div class="phone"><img src="img/tour-en.jpg" alt="The Retrace screen, with a photo stamp standing on the map" width="600" height="1304" loading="lazy"></div>
+    </div>
   </section>
 
-  <section class="section" id="support">
-    <h2>Support &amp; FAQ</h2>
-    <dl>
-      <dt>My photos don't appear on the map</dt>
-      <dd>Photos without location data don't appear on the map. On your iPhone, go to Settings → Privacy &amp; Security → Location Services → Camera and choose “While Using the App” so future photos record their location. Photos received through messaging apps may have had their location removed.</dd>
-      <dt>I want to add a location to photos later</dt>
-      <dd>You can add a location from a photo's info (ⓘ) in the Photos app. To fix many photos at once, you can also use <a href="https://apps.apple.com/app/id6832261732" target="_blank" rel="noopener">GeoPhoto</a>, a location editor from the same developer. Afterwards, open the outing and choose “Load New Photos” from the “…” menu.</dd>
-      <dt>Can I record places without photos?</dt>
-      <dd>Yes. Long-press the map, or choose “Add Place Manually” from the “…” menu on an outing.</dd>
-      <dt>Can I move my records to a new device?</dt>
-      <dd>Records are saved on your device. If “Include in Device Backups” is on in Settings, you can restore them on a new device from an iCloud or computer backup. You can also save your records to a file with Settings → Backup &amp; Data → Export to JSON, and use Import from JSON on the new device. Move the photos themselves with the Photos app (for example, iCloud Photos).</dd>
-      <dt>My Premium purchase isn't showing</dt>
-      <dd>Open Settings in the app (the gear at the top left) and tap “Restore Purchases.” Make sure you're signed in with the same Apple Account you used to purchase.</dd>
-      <dt>How do I cancel my subscription?</dt>
-      <dd>On your iPhone, go to Settings → your name → Subscriptions. Deleting the app doesn't cancel the subscription.</dd>
-    </dl>
-    <p style="margin-top:20px;">If your issue isn't solved, or if you have feedback, please contact us below. You can also use Settings (the gear at the top left) → Contact Us in the app.</p>
-    <p><a href="mailto:tkapps.support@gmail.com?subject=Trippacy%20Support">tkapps.support@gmail.com</a></p>
+  <section class="ways">
+    <div class="wrap">
+      <h2>A diary, without the writing.</h2>
+      <div class="way">
+      <article><div class="phone"><img src="img/past-en.jpg" alt="Trips waiting to be added" width="600" height="1304" loading="lazy"></div><h3>Find a trip, add a stamp</h3><p>Search your photos for past trips all at once, or pick the dates and create a day trip or overnight stay one at a time.</p></article>
+      <article><div class="phone"><img src="img/detail-en.jpg" alt="Outing details" width="600" height="1304" loading="lazy"></div><h3>Add a few words</h3><p>Places and the map are filled in for you. Write what you remember, add tags, and share an outing as a single image.</p></article>
+      <article><div class="phone"><img src="img/calendar-en.jpg" alt="The outing calendar" width="600" height="1304" loading="lazy"></div><h3>Turn the calendar</h3><p>Photos appear on the days you went out. You can also start from days with photos you haven’t recorded yet.</p></article>
+      </div>
+    </div>
   </section>
 
-  <section class="links">
-    <a class="link-card" href="privacy-policy-en.html">
-      <strong>Privacy Policy</strong>
-      How the app handles photos, location, ads, purchases, and tracking
-    </a>
-    <a class="link-card" href="terms-en.html">
-      <strong>Terms of Use</strong>
-      Notes on using the app, purchases, and disclaimers
-    </a>
+  <section class="inside">
+    <div class="wrap cols">
+      <h2>Photos and diary stay on your device.</h2>
+      <div><p>All photo analysis happens on your iPhone or iPad. Your photos and records are never sent to us, and there is no account to create.</p><p>The name Trippacy combines Trip, Privacy, and Legacy. The app is available in English and Japanese.</p><p class="fine">The app goes online to show ads and to count which features are used. You can turn the counting off with Share Usage Data in Settings. See the <a href="privacy-policy-en.html">Privacy Policy</a>.</p></div>
+    </div>
+  </section>
+
+  <section class="price">
+    <div class="wrap cols">
+      <div><h2>Every feature is free.</h2><p class="lead">Premium removes the ads. Nothing else is locked.</p></div>
+      <div><table><tr><th scope="row">Monthly</th><td>Subscription</td></tr><tr><th scope="row">Yearly</th><td>Subscription<small>1-week free trial</small></td></tr><tr><th scope="row">Lifetime</th><td>One-time purchase</td></tr></table><p class="fine">Prices are shown in the app and on the App Store for your region. Subscriptions can be canceled in your App Store account settings.</p></div>
+    </div>
+  </section>
+
+  <section class="support" id="support">
+    <div class="wrap">
+      <h2>Support &amp; FAQ</h2>
+      <div class="faq">
+      <details><summary>My photos don't appear on the map</summary><p>Photos without location data don't appear on the map. On your iPhone, go to Settings → Privacy &amp; Security → Location Services → Camera and choose “While Using the App” so future photos record their location. Photos received through messaging apps may have had their location removed.</p></details>
+      <details><summary>I want to add a location to photos later</summary><p>You can add a location from a photo's info (ⓘ) in the Photos app. To fix many photos at once, you can also use <a href="https://apps.apple.com/app/id6832261732" target="_blank" rel="noopener">GeoPhoto</a>, a location editor from the same developer. Afterwards, open the outing and choose “Load New Photos” from the “…” menu.</p></details>
+      <details><summary>Can I record places without photos?</summary><p>Yes. Long-press the map, or choose “Add Place Manually” from the “…” menu on an outing.</p></details>
+      <details><summary>Can I move my records to a new device?</summary><p>Records are saved on your device. If “Include in Device Backups” is on in Settings, you can restore them on a new device from an iCloud or computer backup. You can also save your records to a file with Settings → Backup &amp; Data → Export to JSON, and use Import from JSON on the new device. Move the photos themselves with the Photos app (for example, iCloud Photos).</p></details>
+      <details><summary>My Premium purchase isn't showing</summary><p>Open Settings in the app (the gear, last in the tab bar) and tap “Restore Purchases.” Make sure you're signed in with the same Apple Account you used to purchase.</p></details>
+      <details><summary>How do I cancel my subscription?</summary><p>On your iPhone, go to Settings → your name → Subscriptions. Deleting the app doesn't cancel the subscription.</p></details>
+      </div>
+      <p class="contact">If your issue isn't solved, or if you have feedback, please contact us below. You can also use Settings (the gear, last in the tab bar) → Contact Us in the app.<br><a href="mailto:tkapps.support@gmail.com?subject=Trippacy%20Support">tkapps.support@gmail.com</a></p>
+    </div>
   </section>
 </main>
 
-<footer>
-  <p>&copy; 2026 T.K Apps</p>
-</footer>
+<footer><div class="wrap"><a href="privacy-policy-en.html">Privacy Policy</a><a href="terms-en.html">Terms of Use</a><a href="../index.html">T.K Apps</a><p>&copy; 2026 T.K Apps</p></div></footer>
+<script src="site.js"></script>
 </body>
 </html>
